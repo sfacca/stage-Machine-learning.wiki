@@ -41,7 +41,7 @@ Stato compiti:
 5. fare struct list esplicativa INIZIATO*  
 6. inizia lezione julia for data science/Dimensionality Reduction NON FATTO  
 + iniziato documento compiti futuri  
-* Julia non ha i puntatori  
+/* Julia non ha i puntatori  
 
 Giorno 9 sett  
 Inizio 11:37  
@@ -123,14 +123,15 @@ Compiti:
 
 1. imparare a fare tutorial in jupyter notebook  
 2. creazione repo github per lo stage
-tutorial crezione git, commit su git da git desktop
-tutorial installazione julia, R, python, vs code, anaconda, docker
-inizio corso julia academy / introduction to julia
-Fine: 1932
-Stato compiti:
+3. tutorial crezione git, commit su git da git desktop   
+4. tutorial installazione julia, R, python, vs code, anaconda, docker  
+5. inizio corso julia academy / introduction to julia  
 
-imparare a fare tutorial in jupyter notebook FATTO
-creazione repo github per lo stage FATTO
-tutorial crezione git, commit su git da git desktop FATTO
-tutorial installazione julia, R, python, vs code, anaconda, docker FATTO
-inizio corso julia academy / introduction to julia INIZIATO
+Fine: 1932  
+Stato compiti:  
+
+1. imparare a fare tutorial in jupyter notebook FATTO  
+2. creazione repo github per lo stage FATTO  
+3. tutorial crezione git, commit su git da git desktop FATTO  
+4. tutorial installazione julia, R, python, vs code, anaconda, docker FATTO  
+5. inizio corso julia academy / introduction to julia INIZIATO  
