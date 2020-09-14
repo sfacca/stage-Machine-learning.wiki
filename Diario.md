@@ -1,4 +1,27 @@
-Giorno 11/9/2020
+Giorno 14/9/2020
+Inizio: 11:00  
+Compiti:  
+    
+1. studiare input della macro @vgplot  
+2. seguire lezione clustering di julia academy/julia for data sciences
+3. fare tutorial su lezione clustering
+4. vedere binary builder.jl per usare C compilato da julia
+5. tipi parametrici in julia
+6. mettere diario in wiki della repo
+
+Pausa pranzo: 
+
+Fine  
+Stato compiti:
+
+1. studiare input della macro @vgplot  
+2. seguire lezione clustering di julia academy/julia for data sciences
+3. fare tutorial su lezione clustering
+4. vedere binary builder.jl per usare C compilato da julia
+5. tipi parametrici in julia
+6. mettere diario in wiki della repo
+
+Giorno 11/9/2020  
 Inizio: 12:00 Compiti:
 
 1. lezione julia for data science/Dimensionality Reduction  
