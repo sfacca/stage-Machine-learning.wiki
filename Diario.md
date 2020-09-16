@@ -16,10 +16,10 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. lezione julia for data science / numerical optimization FATTO
-3. lezione julia for data science / neural nets
-4. fare tutorial julia for data science / numerical optimization INIZIATO
-5. fare tutorial julia for data science / neural nets
-7. vedere JuMP per julia INIZIATO
+3. lezione julia for data science / neural nets INIZIATO
+4. fare tutorial julia for data science / numerical optimization FATTO
+5. fare tutorial julia for data science / neural nets INIZIATO
+7. vedere JuMP per julia FATTO
 
 ---
 
