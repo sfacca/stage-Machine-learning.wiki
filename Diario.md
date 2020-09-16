@@ -19,7 +19,7 @@ Stato compiti:
 3. lezione julia for data science / neural nets
 4. fare tutorial julia for data science / numerical optimization INIZIATO
 5. fare tutorial julia for data science / neural nets
-7. vedere JuMP per julia
+7. vedere JuMP per julia INIZIATO
 
 ---
 
