@@ -1,3 +1,54 @@
+### Giorno 16/9/2020
+Inizio: 11:00  
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. lezione julia for data science / numerical optimization
+3. lezione julia for data science / neural nets
+4. fare tutorial julia for data science / numerical optimization
+5. numerical optimization / neural nets
+7. vedere JuMP per julia
+
+Pausa pranzo:  13:00
+
+Fine  
+Stato compiti: 
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. lezione julia for data science / numerical optimization INIZIATO
+3. lezione julia for data science / neural nets
+4. fare tutorial julia for data science / numerical optimization
+5. numerical optimization / neural nets
+7. vedere JuMP per julia
+
+---
+
+### Giorno 15/9/2020
+Inizio: 11:00  
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. lezione julia for data science / regression
+3. lezione julia for data science / graphs
+4. fare tutorial julia for data science / regression
+5. fare tutorial julia for data science / graphs
+6. vedere pipe |> in julia
+
+
+Pausa pranzo:  14:00 - 15:30
+
+Fine 18:30  
+Stato compiti: 
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. lezione julia for data science / regression FATTO
+3. lezione julia for data science / graphs FATTO
+4. fare tutorial julia for data science / regression FATTO
+5. fare tutorial julia for data science / graphs FATTO
+6. vedere pipe |> in julia FATTO
+
+---
+
 Giorno 14/9/2020
 Inizio: 11:00  
 Compiti:  
