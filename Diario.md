@@ -49,7 +49,7 @@ Stato compiti:
 
 ---
 
-Giorno 14/9/2020
+### Giorno 14/9/2020
 Inizio: 11:00  
 Compiti:  
     
@@ -72,7 +72,9 @@ Stato compiti:
 5. tipi parametrici in julia
 6. mettere diario in wiki della repo
 
-Giorno 11/9/2020  
+---
+
+### Giorno 11/9/2020  
 Inizio: 12:00 Compiti:
 
 1. lezione julia for data science/Dimensionality Reduction  
@@ -94,7 +96,9 @@ Fine 18:00 Stato compiti:
 6. vedere come creare ambiente virtuale* per i notebook julia con manifest/artifact.toml e project.toml FATTO  
 * solo per versione pacchetti  
 
-Giorno 10/9/2020  
+---
+
+### Giorno 10/9/2020  
 Inizio: 14:47  
 Compiti:  
 
@@ -117,7 +121,9 @@ Stato compiti:
 + iniziato documento compiti futuri  
 /* Julia non ha i puntatori  
 
-Giorno 9 sett  
+---
+
+### Giorno 9 sett  
 Inizio 11:37  
 Compiti:  
 
@@ -141,7 +147,9 @@ Stato compiti:
 6. fare tutorial/demo su lezione statistics NON FATTO  
 + aggiunto il diagramma ad albero al riassunto delle caratteristiche hdf5  
 
-Giorno 8 sett  
+---
+
+### Giorno 8 sett  
 Inizio 11:07  
 Compiti:  
 
@@ -158,7 +166,9 @@ Stato compiti:
 2. scrivere un piccolo script che legga un hdf5 e ne descriva le parti FATTO  
 3. iniziare corso julia for data science INIZIATO  
 
-Giorno 7 sett   
+---
+
+### Giorno 7 sett   
 Inizio 10:04 Compiti:  
 
 1. studio struttura dati prisma/hdf5  
@@ -173,9 +183,12 @@ Stato compiti:
 1. studio struttura dati prisma/hdf5 FATTO  
 2. approfondimento sui tools per dati hdf FATTO  
 3. capire come si fanno i grafi ad albero in latex/notebook INIZIATO  
-+ iniziato a vedere pkg hdf5.jl ( https://github.com/JuliaIO/HDF5.jl ) per file hdf5 in julia
++ iniziato a vedere pkg hdf5.jl ( https://github.com/JuliaIO/HDF5.jl ) per file hdf5 in julia  
 
-Giorno 4 sett  
+
+---
+
+### Giorno 4 sett  
 Inizio 10:08  
 Compiti:  
 
@@ -191,7 +204,9 @@ Fine: 1922 Stato compiti:
 2. tutorial esplicativi concetti imparati FATTO  
 3. studio struttura dati prisma/hdf5 INIZIATO  
 
-Giorno 3 sett  
+---
+
+### Giorno 3 sett  
 Inizio 1420  
 Compiti:  
 
