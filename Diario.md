@@ -9,7 +9,7 @@ Compiti:
 5. numerical optimization / neural nets
 7. vedere JuMP per julia
 
-Pausa pranzo:  13:00
+Pausa pranzo:  13:00 - 14:00
 
 Fine  
 Stato compiti: 
