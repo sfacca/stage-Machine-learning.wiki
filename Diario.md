@@ -60,17 +60,17 @@ Compiti:
 5. tipi parametrici in julia
 6. mettere diario in wiki della repo
 
-Pausa pranzo: 
+Pausa pranzo: 12:28 - 13:29
 
-Fine  
+Fine  18:00
 Stato compiti:
 
-1. studiare input della macro @vgplot  
-2. seguire lezione clustering di julia academy/julia for data sciences
-3. fare tutorial su lezione clustering
-4. vedere binary builder.jl per usare C compilato da julia
-5. tipi parametrici in julia
-6. mettere diario in wiki della repo
+1. studiare input della macro @vgplot  FATTO  
+2. seguire lezione clustering di julia academy/julia for data sciences FATTO
+3. fare tutorial su lezione clustering  FATTO
+4. vedere binary builder.jl per usare C compilato da julia INIZIATO
+5. tipi parametrici in julia FATTO
+6. mettere diario in wiki della repo FATTO
 
 ---
 
