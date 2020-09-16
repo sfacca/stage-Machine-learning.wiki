@@ -13,8 +13,8 @@
 8. vedi modo per definire in julia var env comuni a tutto il progetto per definire al volo eg cartella da dove caricare dati
 6. approfondisci splat (...) e reduce
 1. julia relfection introspection
-2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at 
-  https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451]
+2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
+  https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
 2. singular value decomposition in julia (why?)
 
