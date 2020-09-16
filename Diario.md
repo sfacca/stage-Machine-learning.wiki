@@ -6,7 +6,7 @@ Compiti:
 2. lezione julia for data science / numerical optimization
 3. lezione julia for data science / neural nets
 4. fare tutorial julia for data science / numerical optimization
-5. numerical optimization / neural nets
+5. fare tutorial julia for data science / neural nets
 7. vedere JuMP per julia
 
 Pausa pranzo:  13:00 - 14:00
@@ -18,7 +18,7 @@ Stato compiti:
 2. lezione julia for data science / numerical optimization FATTO
 3. lezione julia for data science / neural nets
 4. fare tutorial julia for data science / numerical optimization INIZIATO
-5. numerical optimization / neural nets
+5. fare tutorial julia for data science / neural nets
 7. vedere JuMP per julia
 
 ---
