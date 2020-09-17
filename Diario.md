@@ -15,10 +15,10 @@ Fine
 Stato compiti: 
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
-2. lezione julia for data science / other languages INIZIATO
-3. lezione julia for data science / visualization
-4. fare tutorial julia for data science / other languages INIZIATO
-5. fare tutorial julia for data science / visualization
+2. lezione julia for data science / other languages FATTO
+3. lezione julia for data science / visualization INIZIATO
+4. fare tutorial julia for data science / other languages FATTO
+5. fare tutorial julia for data science / visualization INIZIATO
 6. approfondisci splat (...) e reduce
 
 ---
