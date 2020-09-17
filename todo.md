@@ -11,7 +11,6 @@
 4. vedere presentazione "dependency aware jupyter notebooks" del giorno 2020/7/29 juliacon
 2. vedere metodi per lanciare pacchetti/lib compilate in C come funzioni di julia (per api hdf-eos5)
 8. vedi modo per definire in julia var env comuni a tutto il progetto per definire al volo eg cartella da dove caricare dati
-6. approfondisci splat (...) e reduce
 1. julia relfection introspection
 2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
   https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
