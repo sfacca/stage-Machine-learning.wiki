@@ -3,7 +3,11 @@ Inizio: 12:30
 Compiti:  
     
 1. vedere binary builder.jl per usare C compilato da julia
-
+2. lezione julia for data science / other languages
+3. lezione julia for data science / visualization
+4. fare tutorial julia for data science / other languages
+5. fare tutorial julia for data science / visualization
+6. approfondisci splat (...) e reduce
 
 Pausa pranzo:  
 
@@ -11,7 +15,11 @@ Fine
 Stato compiti: 
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
-
+2. lezione julia for data science / other languages
+3. lezione julia for data science / visualization
+4. fare tutorial julia for data science / other languages
+5. fare tutorial julia for data science / visualization
+6. approfondisci splat (...) e reduce
 
 ---
 
