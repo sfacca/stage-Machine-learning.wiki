@@ -18,7 +18,7 @@ Stato compiti:
 2. lezione julia for data science / other languages FATTO
 3. lezione julia for data science / visualization FATTO
 4. fare tutorial julia for data science / other languages FATTO
-5. fare tutorial julia for data science / visualization INIZIATO
+5. fare tutorial julia for data science / visualization FATTO
 6. approfondisci splat (...) e reduce
 
 ---
