@@ -9,7 +9,7 @@ Compiti:
 5. fare tutorial julia for data science / visualization
 6. approfondisci splat (...) e reduce
 
-Pausa pranzo:  
+Pausa pranzo:  14:00
 
 Fine  
 Stato compiti: 
