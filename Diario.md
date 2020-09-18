@@ -16,7 +16,7 @@ Stato compiti:
 2. approfondisci splat (...) e reduce
 3. lezione julia for data science / classification
 3. fai tutorial julia for data science / classification
-4. rivedere grafo struttura hdf5
+4. rivedere grafo struttura hdf5 FATTO
 5. rivedi notebook ottimizzazione numerica 
 
 ---
