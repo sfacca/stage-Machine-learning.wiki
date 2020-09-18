@@ -6,6 +6,7 @@
 ### Julia
 
 1. ricercare appstack tree
+2. vedi wrapper fortran
 13. vedere AST di julia
 12. vedere package compiler.jl
 4. vedere presentazione "dependency aware jupyter notebooks" del giorno 2020/7/29 juliacon
@@ -30,3 +31,4 @@
 1. rivedi problemi lineari/convessi (RO)
 2. rivedi minimum spanning tree/camm minimi (ASD)
 3. Prisma hdf-eos5 first attempts
+4. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
