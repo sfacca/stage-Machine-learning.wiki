@@ -1,3 +1,27 @@
+### Giorno 18/9/2020
+Inizio: 14:30  
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. approfondisci splat (...) e reduce
+3. lezione julia for data science / classification
+3. fai tutorial julia for data science / classification
+4. rivedere grafo struttura hdf5
+5. rivedi notebook ottimizzazione numerica 
+
+Fine 
+Stato compiti: 
+
+1. vedere binary builder.jl per usare C compilato da julia
+2. approfondisci splat (...) e reduce
+3. lezione julia for data science / classification
+3. fai tutorial julia for data science / classification
+4. rivedere grafo struttura hdf5
+5. rivedi notebook ottimizzazione numerica 
+
+---
+
+
 ### Giorno 17/9/2020
 Inizio: 12:30  
 Compiti:  
