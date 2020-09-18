@@ -32,4 +32,5 @@
 1. rivedi problemi lineari/convessi (RO)
 2. rivedi minimum spanning tree/camm minimi (ASD)
 3. Prisma hdf-eos5 first attempts
+5. vedi pacchetto R per hdf-eos5
 4. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
