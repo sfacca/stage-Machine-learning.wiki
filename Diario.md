@@ -17,7 +17,7 @@ Stato compiti:
 3. lezione julia for data science / classification
 3. fai tutorial julia for data science / classification
 4. rivedere grafo struttura hdf5 FATTO
-5. rivedi notebook ottimizzazione numerica 
+5. rivedi notebook ottimizzazione numerica FATTO
 
 ---
 
