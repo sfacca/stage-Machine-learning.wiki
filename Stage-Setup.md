@@ -41,3 +41,19 @@ from $ \emptyset $ to *progressive learning*...
 - [? python, R, C-C++, java from julia]
 - tex-latex setup and reporting + minimal reproducible tutorial (https://github.com/sisl/tufte_algorithms_book)
 - Prisma satellite specs: ongoing study and information exchange
+
+### II month [aggregated but explodable] tasks
+
+- First month unresolved tasks  
+- DataFrame.jl + julia academy DataFrame  
+- plots and graphs  
+- [? StatsKit.jl]  
+- Queryverse.jl + Electron  
+- matrices, tensors and graphs  
+- HDF5.jl  
+ 
+### Some hints
+
+- segnalami sempre le tue necessità   
+- fai tutte le domande che ti vengano in mente  
+- se arriviamo a vedere come strutturare una rete per il progressive learning dipende anche da te: **è un obiettivo ambizioso**  
