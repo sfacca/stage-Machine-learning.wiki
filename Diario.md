@@ -9,7 +9,7 @@ Compiti:
 4. rivedere grafo struttura hdf5
 5. rivedi notebook ottimizzazione numerica 
 
-Fine  
+Fine 18:30  
 Stato compiti: 
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
