@@ -11,13 +11,13 @@ Compiti:
 
 Pausa pranzo: 13:00 - 14:30
 
-Fine  
+Fine 19:00   
 Stato compiti:  
 
-1. vedere binary builder.jl per usare C compilato da julia
-2. ricerca parametri di compilazione pacchetto C hdf eos5
-3. vedere pacchetto hdf eos5 per R
-4. prime prove di apertura file hdf eos5 del prisma con hdf5.jl
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+3. vedere pacchetto hdf eos5 per R INIZIATO
+4. prime prove di apertura file hdf eos5 del prisma con hdf5.jl INIZIATO
 5. setup QGis FATTO
 6. vedi wrapper fortran FATTO
 
