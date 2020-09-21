@@ -1,4 +1,19 @@
 ### Giorno 18/9/2020
+Inizio: 11:00   
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+
+Pausa pranzo:  
+
+Fine  
+Stato compiti:  
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+
+---
+
+### Giorno 18/9/2020
 Inizio: 14:30  
 Compiti:  
     
