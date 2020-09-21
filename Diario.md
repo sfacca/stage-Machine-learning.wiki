@@ -9,7 +9,7 @@ Compiti:
 5. setup QGis
 6. vedi wrapper fortran
 
-Pausa pranzo:  
+Pausa pranzo: 13:00  
 
 Fine  
 Stato compiti:  
