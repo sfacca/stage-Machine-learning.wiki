@@ -19,7 +19,7 @@ Stato compiti:
 3. vedere pacchetto hdf eos5 per R
 4. prime prove di apertura file hdf eos5 del prisma con hdf5.jl
 5. setup QGis FATTO
-6. vedi wrapper fortran
+6. vedi wrapper fortran FATTO
 
 ---
 
