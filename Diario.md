@@ -1,5 +1,5 @@
 ### Giorno 18/9/2020
-Inizio: 11:00   
+Inizio: 11:30   
 Compiti:  
     
 1. vedere binary builder.jl per usare C compilato da julia
