@@ -3,13 +3,23 @@ Inizio: 11:30
 Compiti:  
     
 1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+4. prime prove di apertura file hdf eos5 del prisma con hdf5.jl
+5. setup QGis
+6. vedi wrapper fortran
 
 Pausa pranzo:  
 
 Fine  
 Stato compiti:  
 
-1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+4. prime prove di apertura file hdf eos5 del prisma con hdf5.jl
+5. setup QGis
+6. vedi wrapper fortran
 
 ---
 
