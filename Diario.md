@@ -10,7 +10,7 @@ Compiti:
 6. finire piccolo programmino per rappresentazione ad albero di file hdf5
 
 
-Pausa pranzo: 
+Pausa pranzo: 13:30
 
 Fine    
 Stato compiti:  
