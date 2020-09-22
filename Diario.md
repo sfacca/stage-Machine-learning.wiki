@@ -18,7 +18,7 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
-4. prime prove di apertura file hdf eos5 del prisma con hdf5.jl INIZIATO
+4. prime prove di apertura file hdf eos5 del prisma con hdf5.jl FATTO
 5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
 6. finire piccolo programmino per rappresentazione ad albero di file hdf5 FATTO
 
