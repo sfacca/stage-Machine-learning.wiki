@@ -28,5 +28,3 @@
 
 ### Altro
 
-
-4. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
