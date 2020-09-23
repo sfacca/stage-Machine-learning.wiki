@@ -1,4 +1,24 @@
 ### Giorno 22/9/2020
+Inizio: 12:00     
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
+
+
+Pausa pranzo:  
+
+Fine     
+Stato compiti:    
+
+
+
+
+---
+
+### Giorno 22/9/2020
 Inizio: 11:30   
 Compiti:  
     
