@@ -1,4 +1,4 @@
-### Giorno 22/9/2020
+### Giorno 23/9/2020
 Inizio: 12:00     
 Compiti:  
     
