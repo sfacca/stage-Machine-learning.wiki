@@ -17,7 +17,6 @@
   https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
 2. singular value decomposition in julia (why?)
-4. convertire pr_convert da R a Julia 
 
 ### Organizzazione
 
