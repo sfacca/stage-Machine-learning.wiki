@@ -18,6 +18,9 @@
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
 2. singular value decomposition in julia (why?)
 1. convertire pr_make_atcor
+2. vedi ArchGDAL.jl https://github.com/yeesian/ArchGDAL.jl/
+3. vedi GDAL.jl https://github.com/JuliaGeo/GDAL.jl
+5. convertire pr_create_vnir
 
 ### Organizzazione
 
