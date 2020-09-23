@@ -5,7 +5,9 @@ Compiti:
 1. vedere binary builder.jl per usare C compilato da julia
 2. ricerca parametri di compilazione pacchetto C hdf eos5
 3. vedere pacchetto hdf eos5 per R
-5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode  
+5. convertire pr_convert da r a julia
+1. convertire ogni funzione scritta in passato in un .jl a parte
 
 
 Pausa pranzo:  
@@ -13,7 +15,12 @@ Pausa pranzo:
 Fine     
 Stato compiti:    
 
-
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode  
+5. convertire pr_convert da r a julia
+1. convertire ogni funzione scritta in passato in un .jl a parte
 
 
 ---
