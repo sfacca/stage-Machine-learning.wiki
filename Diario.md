@@ -15,11 +15,11 @@ Pausa pranzo: 13:30 - 14:30
 Fine     
 Stato compiti:    
 
-1. vedere binary builder.jl per usare C compilato da julia
-2. ricerca parametri di compilazione pacchetto C hdf eos5
-3. vedere pacchetto hdf eos5 per R
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+3. vedere pacchetto hdf eos5 per R INIZIATO
 5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode  
-5. convertire pr_convert da r a julia
+5. convertire pr_convert da r a julia INIZIATO
 1. convertire ogni funzione scritta in passato in un .jl a parte FATTO
 
 
