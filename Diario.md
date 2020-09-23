@@ -10,7 +10,7 @@ Compiti:
 1. convertire ogni funzione scritta in passato in un .jl a parte
 
 
-Pausa pranzo: 13:30 -    
+Pausa pranzo: 13:30 - 14:30   
 
 Fine     
 Stato compiti:    
