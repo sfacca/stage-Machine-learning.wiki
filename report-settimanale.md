@@ -4,7 +4,7 @@
  * finito funzioni per visualizzare struttura dei sottooggetti di un file hdf5
  *   
 2. __Necessità e (quello che intendi fare con quello che hai già scoperto come fare)__
- *  
+ * giovedì 1/ottobre ho un impegno tutto il giorno quindi non riuscirò ad andare avanti    
 3. Suggerimenti
 
 
