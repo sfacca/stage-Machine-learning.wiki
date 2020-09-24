@@ -24,6 +24,7 @@
 7. convertire pr_compute_indexes
 8. convertire pr_create_pan
 9. convertirte pr_create_latlon
+10. convertire pr_create_additional
 
 ### Organizzazione
 
