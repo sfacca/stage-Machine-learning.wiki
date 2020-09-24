@@ -21,6 +21,7 @@
 3. vedi GDAL.jl https://github.com/JuliaGeo/GDAL.jl
 5. convertire pr_create_vnir
 6. convertire pr_rastwrite_lines
+7. convertire pr_compute_indexes
 
 ### Organizzazione
 
