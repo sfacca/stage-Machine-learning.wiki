@@ -7,6 +7,7 @@ Compiti:
 3. vedere pacchetto hdf eos5 per R
 5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode  
 5. convertire pr_convert da r a julia
+2. singular value decomposition in julia (why?)
 
 
 Pausa pranzo:    
@@ -19,6 +20,7 @@ Stato compiti:
 3. vedere pacchetto hdf eos5 per R INIZIATO
 5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode  NON FATTO
 5. convertire pr_convert da r a julia INIZIATO
+2. singular value decomposition in julia (why?)
 
 
 
