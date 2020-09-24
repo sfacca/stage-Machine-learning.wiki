@@ -10,7 +10,7 @@ Compiti:
 2. singular value decomposition in julia (why?)
 
 
-Pausa pranzo: 13:30    
+Pausa pranzo: 13:30 - 14:30    
 
 Fine        
 Stato compiti:    
