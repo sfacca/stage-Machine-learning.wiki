@@ -16,7 +16,6 @@
 2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
   https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
-2. singular value decomposition in julia (why?)
 1. convertire pr_make_atcor
 2. vedi ArchGDAL.jl https://github.com/yeesian/ArchGDAL.jl/
 3. vedi GDAL.jl https://github.com/JuliaGeo/GDAL.jl
@@ -24,7 +23,6 @@
 
 ### Organizzazione
 
-1. convertire ogni funzione scritta in passato in un .jl a parte
 11. mettere apposto organizzazione repo rispetto a struttura dei pkg julia
 16. fare readme.md della repo meglio, più esplicativo
 17. portare tutti gli using in un ambiente virtuale comune a tutti i notebook?
