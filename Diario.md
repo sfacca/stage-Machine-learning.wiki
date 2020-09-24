@@ -12,7 +12,7 @@ Compiti:
 
 Pausa pranzo: 13:30 - 14:30    
 
-Fine        
+Fine 19:00        
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -20,7 +20,7 @@ Stato compiti:
 3. vedere pacchetto hdf eos5 per R INIZIATO
 5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode 
 5. convertire pr_convert da r a julia FATTO 
-2. singular value decomposition in julia (why?)
+2. singular value decomposition in julia (why?) INIZIATO
 
 
 
