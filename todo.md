@@ -20,6 +20,7 @@
 2. vedi ArchGDAL.jl https://github.com/yeesian/ArchGDAL.jl/
 3. vedi GDAL.jl https://github.com/JuliaGeo/GDAL.jl
 5. convertire pr_create_vnir
+6. convertire pr_rastwrite_lines
 
 ### Organizzazione
 
