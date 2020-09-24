@@ -1,3 +1,31 @@
+### Giorno 24/9/2020
+Inizio:    
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode  
+5. convertire pr_convert da r a julia
+
+
+Pausa pranzo:    
+
+Fine        
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+3. vedere pacchetto hdf eos5 per R INIZIATO
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode  NON FATTO
+5. convertire pr_convert da r a julia INIZIATO
+
+
+
+---
+
+
+
 ### Giorno 23/9/2020
 Inizio: 12:00     
 Compiti:  
