@@ -23,6 +23,7 @@
 6. convertire pr_rastwrite_lines
 7. convertire pr_compute_indexes
 8. convertire pr_create_pan
+9. convertirte pr_create_latlon
 
 ### Organizzazione
 
