@@ -22,6 +22,7 @@
 5. convertire pr_create_vnir
 6. convertire pr_rastwrite_lines
 7. convertire pr_compute_indexes
+8. convertire pr_create_pan
 
 ### Organizzazione
 
