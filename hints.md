@@ -1,3 +1,7 @@
+* verificare l'uso di filter e map (eventuale do) al posto dei cicli for, per rendere il codice più leggibile (le funzioni sono oggetti)
+* renderei il porting da R più snello, separando la parte degli indici (che metterei a sé stante e che riguarda praticamente solo il visibile e non tutto lo spettro di prisma)  o più in generale: lettura scrittura [IO] (compresi geotiff) in hdfeos5.jl + moduli di analisi (compreso quello degli indici, trasformandoli in funzioni [tieni conto che uno dei nostri obbiettivi è proprio quello di verificare nuove possibilità di combinazioni tra bande, ossia di creare indici iperspetralli]), le funzionalità potrebbero essere simili a queste: https://it.mathworks.com/help/images/explore-hyperspectral-data-in-the-hyperspectral-viewer.html
+* prepariamoci a creare un package, vedi ad es. qui: https://julialang.github.io/Pkg.jl/v1/creating-packages/; https://www.youtube.com/watch?v=QVmU29rCjaA; https://julia.quantecon.org/more_julia/testing.html
+
 * come gestiamo dati e metadati prisma? controllatina qui: https://github.com/SciML/LabelledArrays.jl e qui: https://github.com/SciML/MultiScaleArrays.jl
 * julia reflection introspection
 * study on julia base struct (e.g. SparseMatrixCSC) [also take a look at https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451]
