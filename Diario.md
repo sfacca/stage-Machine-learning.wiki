@@ -1,3 +1,29 @@
+### Giorno 25/9/2020
+Inizio: 12:00     
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
+2. singular value decomposition in julia (why?)
+1. convertire pr_make_atcor
+
+
+Pausa pranzo:      
+
+Fine          
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+3. vedere pacchetto hdf eos5 per R INIZIATO
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
+2. singular value decomposition in julia (why?) INIZIATO
+4. convertire pr_make_atcor
+
+---
+
 ### Giorno 24/9/2020
 Inizio: 11:30    
 Compiti:  
@@ -18,7 +44,7 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
-5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode 
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode NON FATTO  
 5. convertire pr_convert da r a julia FATTO 
 2. singular value decomposition in julia (why?) INIZIATO
 
