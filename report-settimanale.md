@@ -2,11 +2,12 @@
 
 ### Risultati:  
  1. finito funzioni per visualizzare struttura dei sottooggetti di un file hdf5
- 1.   
+ 1. convertito pr_convert in julia(mancano altre fun del pacchetto)  
 ### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
- 1. giovedì 1/ottobre ho un impegno tutto il giorno quindi non riuscirò ad andare avanti    
+ 1. giovedì 1/ottobre ho un impegno tutto il giorno quindi non riuscirò ad andare avanti  
+ 1. prima finisco di convertire le parti che ci servono di prismaread, poi possiamo modificare gli script secondo le nostre esigienze(eg raster dataframe invece di stack)
 #### Suggerimenti  
-
+2. se si riesce a convertire direttamente prismaread in julia posso smettere di cercar di capire come compilare l'api di hdf eos/come importarla in julia tramite package builder   
 
 
 ---
