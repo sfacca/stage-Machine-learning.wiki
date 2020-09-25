@@ -18,7 +18,7 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
-5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode
+5. vedi awesome neural ode https://github.com/Zymrael/awesome-neural-ode FATTO   
 2. singular value decomposition in julia (why?) INIZIATO
 4. convertire pr_make_atcor
 
