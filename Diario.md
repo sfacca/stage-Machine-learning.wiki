@@ -10,7 +10,7 @@ Compiti:
 1. convertire pr_make_atcor
 
 
-Pausa pranzo: 13:00      
+Pausa pranzo: 13:00 - 14:00       
 
 Fine          
 Stato compiti:    
