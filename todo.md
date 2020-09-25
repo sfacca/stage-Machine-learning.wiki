@@ -29,7 +29,7 @@
 1. imparare come si fanno i package julia
 2. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 3. generalizzare codice sostituendo valori presi dall'hdf di input a valori hard coded particolalri per file del prisma
-4. aumentare leggibilità codice, filter/map invece di for?
+4. aumentare leggibilità codice, filter/map invece di for?; sostituire funzioni ausiliarie con funzioni di base di julia
 
 ### Organizzazione
 
