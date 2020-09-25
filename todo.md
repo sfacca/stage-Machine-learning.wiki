@@ -26,6 +26,12 @@
 9. convertirte pr_create_latlon
 10. convertire pr_create_additional
 
+#### task specifiche hdfeos.jl
+1. imparare come si fanno i package julia
+2. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
+3. generalizzare codice sostituendo valori presi dall'hdf di input a valori hard coded particolalri per file del prisma
+4. aumentare leggibilità codice, filter/map invece di for?
+
 ### Organizzazione
 
 11. mettere apposto organizzazione repo rispetto a struttura dei pkg julia
@@ -34,4 +40,5 @@
 3. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
 
 ### Altro
+
 
