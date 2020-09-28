@@ -10,7 +10,7 @@ Compiti:
 1. convertire pr_create_vnir
 
 
-Pausa pranzo: 13:00         
+Pausa pranzo: 13:00 -14:30         
 
 Fine            
 Stato compiti:    
