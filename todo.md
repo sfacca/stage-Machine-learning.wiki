@@ -18,7 +18,7 @@
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
 2. vedi ArchGDAL.jl https://github.com/yeesian/ArchGDAL.jl/
 3. vedi GDAL.jl https://github.com/JuliaGeo/GDAL.jl
-5. convertire pr_create_vnir
+5. convertire pr_get_geoloc
 6. convertire pr_rastwrite_lines
 7. convertire pr_compute_indexes
 8. convertire pr_create_pan
