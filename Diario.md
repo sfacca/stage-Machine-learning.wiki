@@ -1,3 +1,25 @@
+### Giorno 28/9/2020
+Inizio: 11:30     
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+1. convertire pr_make_atcor
+
+
+Pausa pranzo:         
+
+Fine            
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+3. vedere pacchetto hdf eos5 per R INIZIATO
+4. convertire pr_make_atcor INIZIATO
+
+---
+
 ### Giorno 25/9/2020
 Inizio: 12:00     
 Compiti:  
