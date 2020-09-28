@@ -12,7 +12,7 @@ Compiti:
 
 Pausa pranzo: 13:00 -14:30         
 
-Fine            
+Fine 18:00            
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -20,7 +20,7 @@ Stato compiti:
 3. vedere pacchetto hdf eos5 per R INIZIATO
 4. convertire pr_make_atcor FATTO
 2. approfondisci == vs === FATTO
-1. convertire pr_create_vnir
+1. convertire pr_create_vnir INIZIATO
 ---
 
 ### Giorno 25/9/2020
