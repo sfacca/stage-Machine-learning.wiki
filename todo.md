@@ -18,18 +18,20 @@
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
 2. vedi ArchGDAL.jl https://github.com/yeesian/ArchGDAL.jl/
 3. vedi GDAL.jl https://github.com/JuliaGeo/GDAL.jl
-5. convertire pr_get_geoloc
-6. convertire pr_rastwrite_lines
-7. convertire pr_compute_indexes
-8. convertire pr_create_pan
-10. convertire pr_basegeo
-10. convertire get_geoloc
+
 
 #### task specifiche hdfeos.jl
 1. imparare come si fanno i package julia
 2. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 3. generalizzare codice sostituendo valori presi dall'hdf di input a valori hard coded particolalri per file del prisma
 4. aumentare leggibilità codice, filter/map invece di for?; sostituire funzioni ausiliarie con funzioni di base di julia
+5. convertire pr_get_geoloc
+6. convertire pr_rastwrite_lines
+7. convertire pr_compute_indexes
+8. convertire pr_create_pan
+10. convertire pr_basegeo
+10. convertire get_geoloc
+11. convertire eos_create_vnir in eos_create + eos_create_vnir
 
 ### Organizzazione
 
