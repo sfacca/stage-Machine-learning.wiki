@@ -31,6 +31,7 @@
 8. convertire pr_create_pan
 10. convertire pr_basegeo
 10. convertire get_geoloc
+10. convertire pr_setext_L2D
 11. convertire eos_create_vnir in eos_create + eos_create_vnir
 
 ### Organizzazione
