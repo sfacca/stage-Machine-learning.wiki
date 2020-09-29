@@ -24,6 +24,8 @@
 8. convertire pr_create_pan
 9. convertirte pr_create_latlon
 10. convertire pr_create_additional
+10. convertire pr_basegeo
+10. convertire get_geoloc
 
 #### task specifiche hdfeos.jl
 1. imparare come si fanno i package julia
