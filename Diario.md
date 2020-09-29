@@ -10,7 +10,7 @@ Compiti:
 4. convertirte pr_create_latlon
 
 
-Pausa pranzo:          
+Pausa pranzo: 14:00          
 
 Fine             
 Stato compiti:    
