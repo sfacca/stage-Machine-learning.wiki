@@ -22,8 +22,6 @@
 6. convertire pr_rastwrite_lines
 7. convertire pr_compute_indexes
 8. convertire pr_create_pan
-9. convertirte pr_create_latlon
-10. convertire pr_create_additional
 10. convertire pr_basegeo
 10. convertire get_geoloc
 
