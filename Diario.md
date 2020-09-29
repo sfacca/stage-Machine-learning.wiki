@@ -18,7 +18,7 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
-1. convertire pr_create_vnir INIZIATO
+1. convertire pr_create_vnir FATTO
 2. convertire pr_create_additional
 4. convertirte pr_create_latlon
 ---
