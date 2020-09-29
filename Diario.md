@@ -20,7 +20,7 @@ Stato compiti:
 3. vedere pacchetto hdf eos5 per R INIZIATO
 1. convertire pr_create_vnir FATTO
 2. convertire pr_create_additional FATTO
-4. convertirte pr_create_latlon
+4. convertirte pr_create_latlon FATTO
 ---
 
 ### Giorno 28/9/2020
