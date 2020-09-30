@@ -5,6 +5,9 @@ Compiti:
 1. vedere binary builder.jl per usare C compilato da julia
 2. ricerca parametri di compilazione pacchetto C hdf eos5
 3. vedere pacchetto hdf eos5 per R
+5. convertire pr_get_geoloc
+6. convertire pr_rastwrite_lines
+7. convertire pr_compute_indexes
 
 
 Pausa pranzo: 10:20 - 13:00                
@@ -15,6 +18,9 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
+5. convertire pr_get_geoloc
+6. convertire pr_rastwrite_lines
+7. convertire pr_compute_indexes
 
 
 ---
