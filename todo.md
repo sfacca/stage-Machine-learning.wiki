@@ -31,6 +31,7 @@
 10. convertire pr_setext_L2D
 11. convertire eos_create_vnir in eos_create + eos_create_vnir
 2. guarda pkg templates per trasformare in un pkg https://github.com/invenia/PkgTemplates.jl
+3. pulisci codice
 
 ### Organizzazione
 
