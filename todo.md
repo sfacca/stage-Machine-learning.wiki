@@ -25,9 +25,6 @@
 2. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 3. generalizzare codice sostituendo valori presi dall'hdf di input a valori hard coded particolalri per file del prisma
 4. aumentare leggibilità codice, filter/map invece di for?; sostituire funzioni ausiliarie con funzioni di base di julia
-5. convertire pr_get_geoloc
-6. convertire pr_rastwrite_lines
-7. convertire pr_compute_indexes
 8. convertire pr_create_pan
 10. convertire pr_basegeo
 10. convertire get_geoloc
