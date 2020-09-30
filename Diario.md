@@ -18,9 +18,9 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
-5. convertire pr_get_geoloc
-6. convertire pr_rastwrite_lines
-7. convertire pr_compute_indexes
+5. convertire pr_get_geoloc FATTO
+6. convertire pr_rastwrite_lines FATTO
+7. convertire pr_compute_indexes INIZIATO
 
 
 ---
