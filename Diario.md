@@ -1,3 +1,31 @@
+### Giorno 1/10/2020
+Inizio: 11:00    
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+7. convertire pr_compute_indexes
+10. convertire pr_basegeo
+8. convertire pr_create_pan
+
+
+Pausa pranzo:                  
+
+Fine                 
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+3. vedere pacchetto hdf eos5 per R INIZIATO
+7. convertire pr_compute_indexes INIZIATO
+10. convertire pr_basegeo
+8. convertire pr_create_pan
+
+
+---
+
+
 ### Giorno 30/9/2020
 Inizio: 9:30     
 Compiti:  
