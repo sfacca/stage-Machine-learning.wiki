@@ -25,7 +25,6 @@
 2. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 3. generalizzare codice sostituendo valori presi dall'hdf di input a valori hard coded particolalri per file del prisma
 4. aumentare leggibilità codice, filter/map invece di for?; sostituire funzioni ausiliarie con funzioni di base di julia
-10. convertire pr_setext_L2D
 11. convertire eos_create_vnir in eos_create + eos_create_vnir
 2. guarda pkg templates per trasformare in un pkg https://github.com/invenia/PkgTemplates.jl
 3. pulisci codice
