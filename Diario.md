@@ -7,12 +7,12 @@ Compiti:
 3. vedere pacchetto hdf eos5 per R
 7. convertire pr_compute_indexes
 10. convertire pr_basegeo
-8. convertire pr_create_pan
+8. convertire pr_create_pan, pr_setext_L2D
 
 
 Pausa pranzo: 13:30 - 14:30                  
 
-Fine                 
+Fine 17:00                 
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -20,7 +20,7 @@ Stato compiti:
 3. vedere pacchetto hdf eos5 per R INIZIATO
 7. convertire pr_compute_indexes FATTO
 10. convertire pr_basegeo FATTO
-8. convertire pr_create_pan FATTO
+8. convertire pr_create_pan, pr_setext_L2D FATTO
 
 
 ---
