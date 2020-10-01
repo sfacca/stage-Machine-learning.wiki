@@ -10,7 +10,7 @@ Compiti:
 8. convertire pr_create_pan
 
 
-Pausa pranzo: 13:30                  
+Pausa pranzo: 13:30 - 14:30                  
 
 Fine                 
 Stato compiti:    
