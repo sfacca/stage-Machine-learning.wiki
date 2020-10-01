@@ -20,7 +20,7 @@ Stato compiti:
 3. vedere pacchetto hdf eos5 per R INIZIATO
 7. convertire pr_compute_indexes FATTO
 10. convertire pr_basegeo FATTO
-8. convertire pr_create_pan
+8. convertire pr_create_pan FATTO
 
 
 ---
