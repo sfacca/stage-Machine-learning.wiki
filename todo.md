@@ -35,6 +35,7 @@
 16. fare readme.md della repo meglio, più esplicativo
 17. portare tutti gli using in un ambiente virtuale comune a tutti i notebook?
 3. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
+4. converti notebook senza codice in markdown
 
 ### Altro
 
