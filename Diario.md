@@ -19,7 +19,7 @@ Stato compiti:
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
 7. convertire pr_compute_indexes FATTO
-10. convertire pr_basegeo INIZIATO
+10. convertire pr_basegeo FATTO
 8. convertire pr_create_pan
 
 
