@@ -7,20 +7,17 @@ Compiti:
 3. vedere pacchetto hdf eos5 per R
 4. vedi ArchGDAL
 5. vedi GDAL.jl
-6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni               
 
-
-Pausa pranzo:                    
-
-Fine                   
+Fine 17:30                   
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
-3. vedere pacchetto hdf eos5 per R INIZIATO
+3. vedere pacchetto hdf eos5 per R FATTO
 4. vedi ArchGDAL
-5. vedi GDAL.jl
-6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
+5. vedi GDAL.jl INIZIATO
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni 
 
 ---
 
