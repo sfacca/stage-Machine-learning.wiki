@@ -1,3 +1,25 @@
+### Giorno 2/10/2020
+Inizio: 13:30      
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+3. vedere pacchetto hdf eos5 per R
+
+
+Pausa pranzo:                    
+
+Fine                   
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+3. vedere pacchetto hdf eos5 per R INIZIATO
+
+
+---
+
+
 ### Giorno 1/10/2020
 Inizio: 11:00    
 Compiti:  
