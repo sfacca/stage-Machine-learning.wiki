@@ -3,7 +3,7 @@
 ### Risultati:  
  1. finito prima conversione funzioni prismaread
 ### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
- 1. prossima settimana mi concentro su aggiustare e migliorare le funzioni julia per hdf eos
+ 1. prossima settimana mi concentro su aggiustare le funzioni julia per hdf eos, una volta che raggiungono stabilità possiamo migliorarle per i nostri scopi precisi
  2. mancano ancora da mettere apposto parti di gestione raster (con ArchGDAL?)     
 
 ---
