@@ -5,6 +5,9 @@ Compiti:
 1. vedere binary builder.jl per usare C compilato da julia
 2. ricerca parametri di compilazione pacchetto C hdf eos5
 3. vedere pacchetto hdf eos5 per R
+4. vedi ArchGDAL
+5. vedi GDAL.jl
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 
 
 Pausa pranzo:                    
@@ -15,7 +18,9 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 3. vedere pacchetto hdf eos5 per R INIZIATO
-
+4. vedi ArchGDAL
+5. vedi GDAL.jl
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 
 ---
 
