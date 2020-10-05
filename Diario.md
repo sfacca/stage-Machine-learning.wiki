@@ -11,14 +11,14 @@ Compiti:
 
 Pausa pranzo: 13:30 - 14:00              
 
-Fine                        
+Fine 18:30                          
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
-4. vedi ArchGDAL
+4. vedi ArchGDAL INIZIATO
 5. vedi GDAL.jl INIZIATO
-6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni 
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni NON INIZIATO
 6. convertire eos_create_vnir in eos_create + eos_create_vnir FATTO
 
 ---
