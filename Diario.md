@@ -9,7 +9,7 @@ Compiti:
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 6. convertire eos_create_vnir in eos_create + eos_create_vnir 
 
-Pausa pranzo: 13:30              
+Pausa pranzo: 13:30 - 14:00              
 
 Fine                        
 Stato compiti:    
