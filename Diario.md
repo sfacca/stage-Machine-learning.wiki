@@ -7,7 +7,7 @@ Compiti:
 4. vedi ArchGDAL
 5. vedi GDAL.jl
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
-6. convertire eos_create_vnir in eos_create + eos_create_vnir 
+6. convertire eos_create_vnir in eos_create + eos_create_vnir  
 
 Pausa pranzo: 13:30 - 14:00              
 
@@ -19,7 +19,7 @@ Stato compiti:
 4. vedi ArchGDAL
 5. vedi GDAL.jl INIZIATO
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni 
-6. convertire eos_create_vnir in eos_create + eos_create_vnir
+6. convertire eos_create_vnir in eos_create + eos_create_vnir FATTO
 
 ---
 
