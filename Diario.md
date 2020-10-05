@@ -1,3 +1,24 @@
+### Giorno 5/10/2020
+Inizio:       
+Compiti:  
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+4. vedi ArchGDAL
+5. vedi GDAL.jl
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni               
+
+Fine                     
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+4. vedi ArchGDAL
+5. vedi GDAL.jl INIZIATO
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni 
+
+---
+
 ### Giorno 2/10/2020
 Inizio: 13:30      
 Compiti:  
