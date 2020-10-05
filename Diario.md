@@ -7,9 +7,11 @@ Compiti:
 4. vedi ArchGDAL
 5. vedi GDAL.jl
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
-6. convertire eos_create_vnir in eos_create + eos_create_vnir               
+6. convertire eos_create_vnir in eos_create + eos_create_vnir 
 
-Fine 13:30                       
+Pausa pranzo: 13:30              
+
+Fine                        
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
