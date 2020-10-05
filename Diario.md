@@ -6,7 +6,8 @@ Compiti:
 2. ricerca parametri di compilazione pacchetto C hdf eos5
 4. vedi ArchGDAL
 5. vedi GDAL.jl
-6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni               
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
+6. convertire eos_create_vnir in eos_create + eos_create_vnir               
 
 Fine                     
 Stato compiti:    
@@ -16,6 +17,7 @@ Stato compiti:
 4. vedi ArchGDAL
 5. vedi GDAL.jl INIZIATO
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni 
+6. convertire eos_create_vnir in eos_create + eos_create_vnir
 
 ---
 
@@ -83,7 +85,7 @@ Compiti:
 7. convertire pr_compute_indexes
 
 
-Pausa pranzo: 10:20 - 13:00                
+Pausa pranzo: 10:30 - 13:00                
 
 Fine 18:00               
 Stato compiti:    
