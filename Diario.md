@@ -18,8 +18,8 @@ Stato compiti:
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 4. vedi ArchGDAL INIZIATO
 5. vedi GDAL.jl INIZIATO
-6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
-6. pulisci codice
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
+6. pulisci codice INIZIATO
 
 ---
 
