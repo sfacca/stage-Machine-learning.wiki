@@ -9,7 +9,7 @@ Compiti:
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 6. pulisci codice
 
-Pausa pranzo:                 
+Pausa pranzo: 13:30                 
 
 Fine                             
 Stato compiti:    
