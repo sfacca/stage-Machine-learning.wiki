@@ -4,7 +4,7 @@ Compiti:
     
 1. vedere binary builder.jl per usare C compilato da julia
 2. ricerca parametri di compilazione pacchetto C hdf eos5
-4. vedi ArchGDAL
+4. vedi ArchGDAL 
 5. vedi GDAL.jl
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 6. pulisci codice
@@ -16,8 +16,8 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
-4. vedi ArchGDAL INIZIATO
-5. vedi GDAL.jl INIZIATO
+4. vedi ArchGDAL FATTO
+5. vedi GDAL.jl FATTO
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
 6. pulisci codice INIZIATO
 
