@@ -6,6 +6,7 @@ Compiti:
 2. ricerca parametri di compilazione pacchetto C hdf eos5
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 6. pulisci codice
+5. finalizzare eos_convert
 
 Pausa pranzo:                     
 
