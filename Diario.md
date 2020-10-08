@@ -11,15 +11,15 @@ Compiti:
 
 Pausa pranzo: 13:00 - 13:30                     
 
-Fine                                
+Fine 18:30                                  
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
 6. pulisci codice INIZIATO
-5. finalizzare eos_convert
-6. testing su eos_convert
+5. finalizzare eos_convert INIZIATO
+6. testing su eos_convert INIZIATO
 
 ---
 
