@@ -7,7 +7,6 @@
 
 1. ricercare appstack tree
 13. vedere AST di julia
-4. controlla che pkg.activate basti per prendere toml da cartella del nb
 12. vedere package compiler.jl
 4. vedere presentazione "dependency aware jupyter notebooks" del giorno 2020/7/29 juliacon
 2. vedere metodi per lanciare pacchetti/lib compilate in C come funzioni di julia (per api hdf-eos5)
