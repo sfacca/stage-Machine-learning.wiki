@@ -16,8 +16,6 @@
 2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
   https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
-2. vedi ArchGDAL.jl https://github.com/yeesian/ArchGDAL.jl/
-3. vedi GDAL.jl https://github.com/JuliaGeo/GDAL.jl
 
 
 #### task specifiche hdfeos.jl
