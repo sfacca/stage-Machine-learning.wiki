@@ -19,7 +19,7 @@ Stato compiti:
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
 6. pulisci codice INIZIATO
 5. finalizzare eos_convert INIZIATO
-6. testing su eos_convert INIZIATO
+6. testing su eos_convert NON INIZIATO
 
 ---
 
