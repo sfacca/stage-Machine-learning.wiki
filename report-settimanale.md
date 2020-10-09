@@ -1,3 +1,13 @@
+## Settimana n°5
+
+### Risultati:  
+ 1. imparato a leggere/scrivere raster geolocati con ArchGDAL
+ 1. finito eos_create
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. applicare archgdal al pacchetto è stato più complicato di quanto immaginavo quindi ho finito solo eos_create, comunque dovrebbe essere la parte più difficile     
+
+---
+
 ## Settimana n°4
 
 ### Risultati:  
