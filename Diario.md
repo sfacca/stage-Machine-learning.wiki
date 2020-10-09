@@ -9,7 +9,7 @@ Compiti:
 5. finalizzare eos_convert
 6. testing su eos_convert
 
-Pausa pranzo: 13:00                      
+Pausa pranzo: 13:00 - 14:30                      
 
 Fine                                   
 Stato compiti:    
