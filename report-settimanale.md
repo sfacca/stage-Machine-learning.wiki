@@ -5,7 +5,7 @@
  1. finito eos_create
 ### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
  1. applicare archgdal al pacchetto è stato più complicato di quanto immaginavo quindi ho finito solo eos_create, comunque dovrebbe essere la parte più difficile     
-
+ 2. prossima settimana finisco di rendere utilizzabile convert, almeno per i servizi base (prod l2d, senza applicare matrici errore)
 ---
 
 ## Settimana n°4
