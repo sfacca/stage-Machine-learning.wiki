@@ -1,4 +1,4 @@
-### Giorno 9/10/2020
+### Giorno 12/10/2020
 Inizio: 12:00          
 Compiti:   
     
