@@ -11,7 +11,7 @@ Compiti:
 
 Pausa pranzo: 14:00 - 15:00                                  
 
-Fine                                             
+Fine 19:00                                              
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -19,7 +19,7 @@ Stato compiti:
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
 6. pulisci codice INIZIATO
 6. testing su eos_convert INIZIATO
-6. vedere Queryverse.jl
+6. vedere Queryverse.jl INIZIATO
 
 ---
 
