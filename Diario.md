@@ -1,3 +1,28 @@
+### Giorno 15/10/2020
+Inizio: 12:00          
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
+6. pulisci codice
+6. testing su eos_convert
+6. vedere Queryverse.jl
+
+Pausa pranzo:                                  
+
+Fine                                                
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
+6. pulisci codice INIZIATO
+6. testing su eos_convert INIZIATO
+6. vedere Queryverse.jl INIZIATO
+
+---
+
 ### Giorno 14/10/2020
 Inizio: 12:00          
 Compiti:   
