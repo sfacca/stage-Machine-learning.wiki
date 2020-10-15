@@ -9,7 +9,7 @@ Compiti:
 6. testing su eos_convert
 6. vedere Queryverse.jl
 
-Pausa pranzo: 14:00 -                                    
+Pausa pranzo: 14:00 - 15:00                                   
 
 Fine                                                
 Stato compiti:    
