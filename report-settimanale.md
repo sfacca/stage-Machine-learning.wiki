@@ -1,3 +1,11 @@
+## Settimana n°6
+
+### Risultati:  
+ 1. testato eos_create e messo apposto i servizi base
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. come da mail devo controllare i raster degli errori
+ 2. devo riprendere tutte le cose che ho lasciato in sospeso mentre mi concentravo sul codice
+---
 ## Settimana n°5
 
 ### Risultati:  
