@@ -9,7 +9,7 @@ Compiti:
 6. pulisci codice
 6. vedere Queryverse.jl
 
-Pausa pranzo: 13:00 -                                      
+Pausa pranzo: 13:00 - 14:00                                       
 
 Fine                                                   
 Stato compiti:    
