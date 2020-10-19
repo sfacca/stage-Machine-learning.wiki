@@ -1,3 +1,24 @@
+### Giorno 19/10/2020
+Inizio:            
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. ricerca parametri di compilazione pacchetto C hdf eos5
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
+4. vedi GeometricFlux.jl
+
+Pausa pranzo:                                        
+
+Fine                                                      
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
+
+---
+
 ### Giorno 16/10/2020
 Inizio: 12:00          
 Compiti:   
@@ -18,7 +39,7 @@ Stato compiti:
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
-6. pulisci codice INIZIATO
+6. pulisci codice FATTO
 6. vedere Queryverse.jl FATTO
 
 ---
