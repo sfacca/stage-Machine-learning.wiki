@@ -41,5 +41,6 @@
 5. vedi JLD2 in rapporto a HDF5 https://github.com/JuliaIO/JLD2.jl
 6. vedi come fare wrapper con Clang.jl
 7. vedi https://github.com/appelmar/gdalcubes_R come esempio di rappresentazione dati (in R)
+1. vedi EasyData https://github.com/ma-laforge/EasyData.jl
 
 
