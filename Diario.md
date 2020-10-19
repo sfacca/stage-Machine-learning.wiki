@@ -17,7 +17,7 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 2. ricerca parametri di compilazione pacchetto C hdf eos5 INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
-6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni INIZIATO
+6. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni FATTO
 5. imparare come si fanno i package julia FATTO
 6. guarda pkg templates per trasformare in un pkg https://github.com/invenia/PkgTemplates.jl FATTO
 
