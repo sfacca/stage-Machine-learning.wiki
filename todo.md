@@ -15,14 +15,17 @@
 2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
   https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
+3. vedi DateFrameDBs
+4. vedi CImGui
+5. vedi Poptart.jl
+6. vedi Ludwig https://github.com/uber/ludwig https://arxiv.org/pdf/1909.07930.pdf
+7. 
 
 
 #### task specifiche hdfeos.jl
 1. imparare come si fanno i package julia
-2. snellire codice nei file singoli partizionando i sottopassaggi dlle singole funzioni
 3. generalizzare codice sostituendo valori presi dall'hdf di input a valori hard coded particolalri per file del prisma
 4. aumentare leggibilità codice, filter/map invece di for?; sostituire funzioni ausiliarie con funzioni di base di julia
-2. guarda pkg templates per trasformare in un pkg https://github.com/invenia/PkgTemplates.jl
 
 ### Organizzazione
 
@@ -30,7 +33,6 @@
 16. fare readme.md della repo meglio, più esplicativo
 17. portare tutti gli using in un ambiente virtuale comune a tutti i notebook?
 3. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
-4. converti notebook senza codice in markdown
 
 ### Altro
 
