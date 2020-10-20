@@ -3,7 +3,12 @@ Inizio: 12:00
 Compiti:   
     
 1. vedere binary builder.jl per usare C compilato da julia
-4. vedi GeometricFlux.jl
+2. vedi GeometricFlux.jl
+3. riordina codice seguendo style guidelines
+4. vedi statskit.jl 
+5. vedi Pluto.jl
+6. converti notebook senza codice in markdown
+
 
 Pausa pranzo:                                            
 
@@ -12,6 +17,10 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
+3. riordina codice seguendo style guidelines
+4. vedi statskit.jl 
+5. vedi Pluto.jl
+6. converti notebook senza codice in markdown
 
 ---
 ### Giorno 19/10/2020
