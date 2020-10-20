@@ -12,15 +12,15 @@ Compiti:
 
 Pausa pranzo: 14:00 - 14:30                                            
 
-Fine                                                        
+Fine 18:30                                                          
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 3. riordina codice seguendo style guidelines FATTO
-4. vedi statskit.jl 
-5. vedi Pluto.jl
-6. converti notebook senza codice in markdown
+4. vedi statskit.jl FATTO
+5. vedi Pluto.jl FATTO
+6. converti notebook senza codice in markdown FATTO
 
 ---
 ### Giorno 19/10/2020
