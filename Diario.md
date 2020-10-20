@@ -1,3 +1,19 @@
+### Giorno 20/10/2020
+Inizio: 12:00            
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+4. vedi GeometricFlux.jl
+
+Pausa pranzo:                                            
+
+Fine                                                        
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+
+---
 ### Giorno 19/10/2020
 Inizio: 12:00            
 Compiti:   
