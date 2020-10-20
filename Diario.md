@@ -17,7 +17,7 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
-3. riordina codice seguendo style guidelines
+3. riordina codice seguendo style guidelines FATTO
 4. vedi statskit.jl 
 5. vedi Pluto.jl
 6. converti notebook senza codice in markdown
