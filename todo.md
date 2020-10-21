@@ -15,18 +15,14 @@
 2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
   https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
-3. vedi DateFrameDBs
-4. vedi CImGui
-5. vedi Poptart.jl
 6. vedi Ludwig https://github.com/uber/ludwig https://arxiv.org/pdf/1909.07930.pdf
-7. 
 
 
 #### task specifiche hdfeos.jl
 1. imparare come si fanno i package julia
 3. generalizzare codice sostituendo valori presi dall'hdf di input a valori hard coded particolalri per file del prisma
 4. aumentare leggibilità codice, filter/map invece di for?; sostituire funzioni ausiliarie con funzioni di base di julia
-5. controlla cubo errori
+
 
 ### Organizzazione
 
