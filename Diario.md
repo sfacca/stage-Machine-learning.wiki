@@ -10,15 +10,15 @@ Compiti:
 6. controlla cubo errori
                                 
 
-Fine                                                          
+Fine 18:30                                                            
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
-3. vedi DateFrameDBs
-4. vedi CImGui
-5. vedi Poptart.jl
-6. controlla cubo errori
+3. vedi DateFrameDBs NON INIZIATO
+4. vedi CImGui INIZIATO
+5. vedi Poptart.jl NON INIZIATO
+6. controlla cubo errori FATTO
 
 ---
 
