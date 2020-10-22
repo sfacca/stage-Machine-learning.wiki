@@ -1,3 +1,26 @@
+### Giorno 22/10/2020
+Inizio: 12:00            
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+3. vedi DateFrameDBs
+4. vedi CImGui
+5. vedi Poptart.jl
+                                
+Pausa pranzo:  
+
+Fine                                                              
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+3. vedi DateFrameDBs NON INIZIATO
+4. vedi CImGui INIZIATO
+5. vedi Poptart.jl NON INIZIATO
+
+---
+
 ### Giorno 21/10/2020
 Inizio: 12:30            
 Compiti:   
