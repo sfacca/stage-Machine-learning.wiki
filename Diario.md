@@ -7,6 +7,7 @@ Compiti:
 3. vedi DateFrameDBs
 4. vedi CImGui
 5. vedi Poptart.jl
+6. fixa cubo errori
                                 
 Pausa pranzo:  
 
@@ -18,6 +19,7 @@ Stato compiti:
 3. vedi DateFrameDBs NON INIZIATO
 4. vedi CImGui INIZIATO
 5. vedi Poptart.jl NON INIZIATO
+6. fixa cubo errori
 
 ---
 
