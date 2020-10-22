@@ -9,7 +9,7 @@ Compiti:
 5. vedi Poptart.jl
 6. fixa cubo errori
                                 
-Pausa pranzo: 13:30 -      
+Pausa pranzo: 13:30 - 14:00        
 
 Fine                                                              
 Stato compiti:    
