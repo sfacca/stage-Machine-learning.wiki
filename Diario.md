@@ -9,7 +9,7 @@ Compiti:
 5. vedi Poptart.jl
 6. fare gui per eos_convert
                                 
-Pausa pranzo:          
+Pausa pranzo: 13:00 -           
 
 Fine                                                                
 Stato compiti:    
