@@ -11,15 +11,15 @@ Compiti:
                                 
 Pausa pranzo: 13:00 - 13:30          
 
-Fine                                                                
+Fine 18:30                                                                  
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 3. vedi DateFrameDBs NON INIZIATO
 4. vedi CImGui INIZIATO
-5. vedi Poptart.jl NON INIZIATO
-6. fare gui per eos_convert
+5. vedi Poptart.jl INIZIATO
+6. fare gui per eos_convert INIZIATO
 
 ---
 
