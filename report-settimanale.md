@@ -1,3 +1,12 @@
+## Settimana n°7
+
+### Risultati:  
+ 1. messo apposto errore sul tif degli errori
+ 2. imparato a usare pluto in maniera basilare
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. per velocizzare testing futuri e per fare dimostrazioni più facili a terzi farò una piccola gui per lo script
+ 2. poptart e CImGui han veramente poca documentazione e ancora meno esempi
+---
 ## Settimana n°6
 
 ### Risultati:  
