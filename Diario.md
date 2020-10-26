@@ -1,3 +1,27 @@
+### Giorno 26/10/2020
+Inizio: 11:30            
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+3. vedi DateFrameDBs
+4. vedi CImGui
+5. vedi Poptart.jl
+6. fare gui per eos_convert
+                                
+Pausa pranzo:           
+
+Fine                                                                   
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+3. vedi DateFrameDBs NON INIZIATO
+4. vedi CImGui INIZIATO
+5. vedi Poptart.jl INIZIATO
+6. fare gui per eos_convert INIZIATO
+
+---
 ### Giorno 23/10/2020
 Inizio: 12:00            
 Compiti:   
