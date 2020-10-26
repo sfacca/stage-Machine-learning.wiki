@@ -16,7 +16,7 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
-3. vedi DateFrameDBs NON INIZIATO
+3. vedi DateFrameDBs FATTO
 4. vedi CImGui INIZIATO
 5. vedi Poptart.jl INIZIATO
 6. fare gui per eos_convert INIZIATO
