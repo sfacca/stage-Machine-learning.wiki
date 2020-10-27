@@ -16,9 +16,9 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
-4. vedi CImGui INIZIATO
-5. vedi Poptart.jl INIZIATO
-6. fare gui per eos_convert INIZIATO
+4. vedi CImGui FATTO
+5. vedi Poptart.jl FATTO
+6. fare gui per eos_convert FATTO
 6. guarda invenia https://invenia.github.io/blog/ FATTO
 
 ---
