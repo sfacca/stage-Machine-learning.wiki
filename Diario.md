@@ -9,7 +9,7 @@ Compiti:
 6. fare gui per eos_convert
 8888. guarda invenia https://invenia.github.io/blog/
                                 
-Pausa pranzo:                  
+Pausa pranzo: 13:00-                  
 
 Fine                                                                       
 Stato compiti:    
