@@ -4,10 +4,10 @@ Compiti:
     
 1. vedere binary builder.jl per usare C compilato da julia
 2. vedi GeometricFlux.jl
-3. vedi DateFrameDBs
 4. vedi CImGui
 5. vedi Poptart.jl
 6. fare gui per eos_convert
+8888. guarda invenia https://invenia.github.io/blog/
                                 
 Pausa pranzo:                  
 
@@ -16,10 +16,10 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
-3. vedi DateFrameDBs FATTO
 4. vedi CImGui INIZIATO
 5. vedi Poptart.jl INIZIATO
 6. fare gui per eos_convert INIZIATO
+6. guarda invenia https://invenia.github.io/blog/
 
 ---
 ### Giorno 26/10/2020
