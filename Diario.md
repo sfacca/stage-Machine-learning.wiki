@@ -19,7 +19,7 @@ Stato compiti:
 4. vedi CImGui INIZIATO
 5. vedi Poptart.jl INIZIATO
 6. fare gui per eos_convert INIZIATO
-6. guarda invenia https://invenia.github.io/blog/
+6. guarda invenia https://invenia.github.io/blog/ FATTO
 
 ---
 ### Giorno 26/10/2020
