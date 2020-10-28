@@ -9,7 +9,7 @@ Compiti:
 5. vedi come fare wrapper con Clang.jl
 6. vedere AST di julia
 
-Pausa pranzo:                     
+Pausa pranzo: 13:00 - 14:00                    
 
 Fine                                                                         
 Stato compiti:    
