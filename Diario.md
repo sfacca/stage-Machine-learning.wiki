@@ -4,6 +4,10 @@ Compiti:
     
 1. vedere binary builder.jl per usare C compilato da julia
 2. vedi GeometricFlux.jl
+3. vedi ImagePhaseCongruency
+4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
+5. vedi come fare wrapper con Clang.jl
+6. vedere AST di julia
 
 Pausa pranzo:                     
 
@@ -12,6 +16,10 @@ Stato compiti:
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
+3. vedi ImagePhaseCongruency
+4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
+5. vedi come fare wrapper con Clang.jl
+6. vedere AST di julia
 
 ---
 ### Giorno 27/10/2020
