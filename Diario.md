@@ -11,15 +11,15 @@ Compiti:
 
 Pausa pranzo: 13:00 - 14:00                    
 
-Fine                                                                         
+Fine 19:00                                                                         
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 3. vedi ImagePhaseCongruency FATTO
-4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
+4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
 5. vedi come fare wrapper con Clang.jl
-6. vedere AST di julia
+6. vedere AST di julia FATTO
 
 ---
 ### Giorno 27/10/2020
