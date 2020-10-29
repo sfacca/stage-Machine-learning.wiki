@@ -12,13 +12,13 @@ Compiti:
 
 Pausa pranzo: 14:30 - 15:00                      
 
-Fine                                                                           
+Fine 18:00                                                                           
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
-5. vedi come fare wrapper con Clang.jl
+5. vedi come fare wrapper con Clang.jl INIZIATO
 4. vedere presentazione "dependency aware jupyter notebooks" del giorno 2020/7/29 juliacon FATTO
 2. study on julia base struct (e.g. SparseMatrixCSC) FATTO
 
