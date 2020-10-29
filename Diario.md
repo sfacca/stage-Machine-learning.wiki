@@ -6,6 +6,9 @@ Compiti:
 2. vedi GeometricFlux.jl
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
 5. vedi come fare wrapper con Clang.jl
+4. vedere presentazione "dependency aware jupyter notebooks" del giorno 2020/7/29 juliacon
+2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
+  https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 
 Pausa pranzo:                      
 
@@ -16,6 +19,9 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
 5. vedi come fare wrapper con Clang.jl
+4. vedere presentazione "dependency aware jupyter notebooks" del giorno 2020/7/29 juliacon
+2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
+  https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 
 ---
 ### Giorno 28/10/2020
