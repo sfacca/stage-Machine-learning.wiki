@@ -10,7 +10,7 @@ Compiti:
 2. study on julia base struct (e.g. SparseMatrixCSC) [also take a look at  
   https://www.youtube.com/watch?v=ConoBmjlivs&list=RDCMUC9IuUwwE2xdjQUT_LMLONoA&start_radio=1&t=1451 ]
 
-Pausa pranzo: 14:00 -                       
+Pausa pranzo: 14:30 - 15:00                      
 
 Fine                                                                           
 Stato compiti:    
