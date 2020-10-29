@@ -1,3 +1,23 @@
+### Giorno 29/10/2020
+Inizio: 12:00                
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
+5. vedi come fare wrapper con Clang.jl
+
+Pausa pranzo:                      
+
+Fine                                                                           
+Stato compiti:    
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
+5. vedi come fare wrapper con Clang.jl
+
+---
 ### Giorno 28/10/2020
 Inizio: 12:00                
 Compiti:   
@@ -18,7 +38,7 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 3. vedi ImagePhaseCongruency FATTO
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
-5. vedi come fare wrapper con Clang.jl
+5. vedi come fare wrapper con Clang.jl NON INIZIATO
 6. vedere AST di julia FATTO
 
 ---
