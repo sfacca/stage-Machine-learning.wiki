@@ -1,5 +1,5 @@
 ### Giorno 30/10/2020
-Inizio: 12:00                
+Inizio: 9:00                
 Compiti:   
     
 1. vedere binary builder.jl per usare C compilato da julia
@@ -9,9 +9,9 @@ Compiti:
 6. vedi Flux
 7. vedi Turing jl https://github.com/TuringLang/Turing.jl
 
-Pausa pranzo: 14:30 - 15:00                      
+Pausa pranzo: 10:00 - 13:00                      
 
-Fine 18:00                                                                           
+Fine                                                                            
 Stato compiti:    
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
