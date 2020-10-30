@@ -5,6 +5,10 @@
 
 ### Julia
 
+1. vedi Turing jl https://github.com/TuringLang/Turing.jl
+2. vedi Flux
+3. vedi esempi Flux https://github.com/FluxML/model-zoo/
+4. vedi CSTParser https://github.com/julia-vscode/CSTParser.jl
 1. ricercare appstack tree
 13. vedere AST di julia
 12. vedere package compiler.jl
