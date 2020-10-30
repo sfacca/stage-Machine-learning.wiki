@@ -19,7 +19,7 @@ Stato compiti: 18:30
 4. vedi GeometricFlux.jl INIZIATO
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
-6. vedi Flux
+6. vedi Flux NON INIZIATO
 7. vedi Turing jl https://github.com/TuringLang/Turing.jl FATTO
 7. reinstallato Julia FATTO
 
