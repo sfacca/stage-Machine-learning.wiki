@@ -9,6 +9,7 @@ Compiti:
 6. vedi Flux
 7. vedi Turing jl https://github.com/TuringLang/Turing.jl
 
+
 Pausa pranzo: 10:00 - 13:00                      
 
 Fine                                                                            
@@ -20,7 +21,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 6. vedi Flux
 7. vedi Turing jl https://github.com/TuringLang/Turing.jl
-
+7. reinstallato Julia FATTO
 
 ---
 ### Giorno 29/10/2020
