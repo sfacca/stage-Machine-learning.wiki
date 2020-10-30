@@ -1,3 +1,11 @@
+## Settimana n°8
+
+### Risultati:  
+ 1. fatto piccola gui per eos convert
+ 2. rinfrescato strutture basi per risparmio memoria (sparse, diagonal, svd, etc)
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. eos convert, nel prendere il cubo dati dal file, arriva ad allocare sui 4+ giga, usare matrici sparse dovrebbe migliorare la cosa (e velocizzare)
+---
 ## Settimana n°7
 
 ### Risultati:  
