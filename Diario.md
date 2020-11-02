@@ -10,7 +10,7 @@ Compiti:
 7. vedi esempi Flux https://github.com/FluxML/model-zoo/
 
 
-Pausa pranzo:                        
+Pausa pranzo: 13:00 - 14:00                        
 
 Fine                                                                            
 Stato compiti:        
