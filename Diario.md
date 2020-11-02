@@ -1,3 +1,26 @@
+### Giorno 2/11/2020
+Inizio: 11:30                
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
+5. vedi come fare wrapper con Clang.jl
+6. vedi Flux
+
+
+Pausa pranzo:                        
+
+Fine                                                                            
+Stato compiti:        
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
+5. vedi come fare wrapper con Clang.jl INIZIATO
+6. vedi Flux NON INIZIATO
+
+---
 ### Giorno 30/10/2020
 Inizio: 9:00                
 Compiti:   
