@@ -7,6 +7,7 @@ Compiti:
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
 5. vedi come fare wrapper con Clang.jl
 6. vedi Flux
+7. vedi esempi Flux https://github.com/FluxML/model-zoo/
 
 
 Pausa pranzo:                        
@@ -19,6 +20,7 @@ Stato compiti:
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 6. vedi Flux NON INIZIATO
+3. vedi esempi Flux https://github.com/FluxML/model-zoo/
 
 ---
 ### Giorno 30/10/2020
