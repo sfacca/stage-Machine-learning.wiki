@@ -10,7 +10,7 @@ Compiti:
 6. vedi CSTParser https://github.com/julia-vscode/CSTParser.jl
 
 
-Pausa pranzo:                          
+Pausa pranzo: 13:00 - 14:00                            
 
 Fine                                                                                
 Stato compiti:        
