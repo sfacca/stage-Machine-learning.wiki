@@ -1,11 +1,13 @@
 ### Giorno 3/11/2020
-Inizio:                  
+Inizio: 12:00                    
 Compiti:   
     
 1. vedere binary builder.jl per usare C compilato da julia
 2. vedi GeometricFlux.jl
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl
 5. vedi come fare wrapper con Clang.jl
+5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
+6. vedi CSTParser https://github.com/julia-vscode/CSTParser.jl
 
 
 Pausa pranzo:                          
@@ -17,6 +19,8 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
+5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
+6. vedi CSTParser https://github.com/julia-vscode/CSTParser.jl
 
 ---
 ### Giorno 2/11/2020
