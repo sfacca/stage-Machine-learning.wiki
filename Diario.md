@@ -1,5 +1,5 @@
 ### Giorno 3/11/2020
-Inizio: 11:30                
+Inizio:                  
 Compiti:   
     
 1. vedere binary builder.jl per usare C compilato da julia
@@ -8,9 +8,9 @@ Compiti:
 5. vedi come fare wrapper con Clang.jl
 
 
-Pausa pranzo: 13:00 - 14:00                        
+Pausa pranzo:                          
 
-Fine 18:30                                                                              
+Fine                                                                                
 Stato compiti:        
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
