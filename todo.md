@@ -30,7 +30,6 @@
 
 1. guarda invenia https://invenia.github.io/blog/
 2. confronta specifiche prisma con specifiche di altri prodotti hdf eos https://webapps.itc.utwente.nl/sensor/Default.aspx?view=allsensors
-3. vedi ImagePhaseCongruency
 5. vedi JLD2 in rapporto a HDF5 https://github.com/JuliaIO/JLD2.jl
 7. vedi https://github.com/appelmar/gdalcubes_R come esempio di rappresentazione dati (in R)
 
