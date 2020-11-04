@@ -10,7 +10,7 @@ Compiti:
 6. vedi https://arxiv.org/pdf/1909.07930.pdf
 
 
-Pausa pranzo:                              
+Pausa pranzo: 14:00 - 14:30                               
 
 Fine                                                                                    
 Stato compiti:        
