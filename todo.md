@@ -10,8 +10,6 @@
 8. vedi modo per definire in julia var env comuni a tutto il progetto per definire al volo eg cartella da dove caricare dati
 1. julia relfection introspection
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
-6. vedi Ludwig https://github.com/uber/ludwig https://arxiv.org/pdf/1909.07930.pdf
-6. vedi ImPlot
 
 
 #### task specifiche hdfeos.jl
