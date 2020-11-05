@@ -1,5 +1,5 @@
 ### Giorno 5/11/2020
-Inizio:                     
+Inizio:  12:00                      
 Compiti:   
     
 1. vedere binary builder.jl per usare C compilato da julia
@@ -9,7 +9,7 @@ Compiti:
 5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
 
 
-Pausa pranzo:                                 
+Pausa pranzo:                                  
 
 Fine                                                                                      
 Stato compiti:        
