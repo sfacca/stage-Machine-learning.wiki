@@ -20,7 +20,7 @@ Stato compiti:
 4. vedi EasyData https://github.com/ma-laforge/EasyData.jl (CMDimData) FATTO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
-6. vedi ImPlot
+6. vedi ImPlot FATTO
 
 ---
 ### Giorno 4/11/2020
