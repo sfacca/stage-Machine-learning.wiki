@@ -10,10 +10,10 @@ Compiti:
 6. vedi ImPlot
 
 
-Pausa pranzo:                                  
+Pausa pranzo: 13:00 - 14:00                                    
 
 Fine                                                                                      
-Stato compiti:        
+Stato compiti: 18:30       
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
