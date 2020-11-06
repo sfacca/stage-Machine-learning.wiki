@@ -1,3 +1,8 @@
+## Settimana n°9
+
+### Risultati:  
+ 1. visto svariati pacchetti di ml, grafica e statistica
+---
 ## Settimana n°8
 
 ### Risultati:  
