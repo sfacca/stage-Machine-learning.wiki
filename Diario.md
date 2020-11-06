@@ -17,7 +17,7 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
-5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
+5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk FATTO
 5. vedi JuliaStats/Rmath FATTO
 6. vedi JuliaStats/StatsFuns FATTO
 
