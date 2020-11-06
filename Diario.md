@@ -1,3 +1,24 @@
+### Giorno 6/11/2020
+Inizio:  12:00                      
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+5. vedi come fare wrapper con Clang.jl
+5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
+
+
+Pausa pranzo:                                     
+
+Fine                                                                                      
+Stato compiti:          
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+5. vedi come fare wrapper con Clang.jl INIZIATO
+5. transition from jupyter notebooks (json) to Pluto.jl (pure julia reusable code) https://www.youtube.com/watch?v=IAF8DjrQSSk
+
+---
 ### Giorno 5/11/2020
 Inizio:  12:00                      
 Compiti:   
