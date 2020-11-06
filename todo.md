@@ -10,7 +10,7 @@
 8. vedi modo per definire in julia var env comuni a tutto il progetto per definire al volo eg cartella da dove caricare dati
 1. julia relfection introspection
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
-2. vedi pacchetti in https://discourse.julialang.org/t/random-variables-in-julia-working-list/48762
+2. vedi pacchetti in https://discourse.julialang.org/t/random-variables-in-julia-working-list/48762 (fatto fine rmath incluso)
 
 
 #### task specifiche hdfeos.jl
