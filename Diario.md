@@ -9,7 +9,7 @@ Compiti:
 5. vedi SkewDist
 6. vedi AlphaStableDistributions
 
-Pausa pranzo: 14:30 -                                      
+Pausa pranzo: 14:30 - 15:00                                        
 
 Fine                                                                                          
 Stato compiti:          
