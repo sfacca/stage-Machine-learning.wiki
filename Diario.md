@@ -5,6 +5,9 @@ Compiti:
 1. vedere binary builder.jl per usare C compilato da julia
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
+6. vedi GSL
+5. vedi SkewDist
+6. vedi AlphaStableDistributions
 
 Pausa pranzo:                                     
 
@@ -14,6 +17,9 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
+6. vedi GSL
+5. vedi SkewDist
+6. vedi AlphaStableDistributions
 
 ---
 ### Giorno 6/11/2020
