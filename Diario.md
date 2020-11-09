@@ -1,4 +1,4 @@
-### Giorno 11/11/2020
+### Giorno 09/11/2020
 Inizio:  12:00                      
 Compiti:   
     
@@ -9,7 +9,7 @@ Compiti:
 5. vedi SkewDist
 6. vedi AlphaStableDistributions
 
-Pausa pranzo:                                     
+Pausa pranzo: 14:30 -                                      
 
 Fine                                                                                          
 Stato compiti:          
