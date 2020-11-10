@@ -5,9 +5,7 @@ Compiti:
 1. vedere binary builder.jl per usare C compilato da julia
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
-6. vedi GSL
 5. vedi SkewDist
-6. vedi AlphaStableDistributions
 
 Pausa pranzo:                                          
 
