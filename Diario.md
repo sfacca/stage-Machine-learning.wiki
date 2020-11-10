@@ -6,6 +6,8 @@ Compiti:
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
 5. vedi SkewDist
+6. vedi PearsonDistribution
+7. vedi GeneralizedLambdaDistribution
 
 Pausa pranzo:                                          
 
@@ -16,6 +18,8 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 5. vedi SkewDist INIZIATO
+6. vedi PearsonDistribution
+7. vedi GeneralizedLambdaDistribution
 
 ---
 ### Giorno 09/11/2020
