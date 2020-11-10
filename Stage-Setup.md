@@ -11,7 +11,7 @@ from $ \emptyset $ to *progressive learning*...
 
 ### III month - statistic tasks
 
-- II month unresolved tasks (pulire il codice, preparare il pacchetto HDFEos5.jl e copiarlo su repository github/sfacca a sé stante - possibilità di caricamento tramite git-PKg: ] add https://github.com/sfacca/HDFEos5.jl | Pkg.add("https://github.com/sfacca/HDFEos5.jl")) 
+- II month unresolved tasks (pulire il codice, minimizzare le dipendenze, preparare il pacchetto HDFEos5.jl e copiarlo su repository github/sfacca a sé stante - possibilità di caricamento tramite git-PKg: ] add https://github.com/sfacca/HDFEos5.jl | Pkg.add("https://github.com/sfacca/HDFEos5.jl")) 
 - studio della statistica con julia [cartella dedicata] (https://statisticswithjulia.org/; https://github.com/h-Klok/StatsWithJuliaBook)
 - statistiche applicate: riprodurre in julia le funzioni (moduli vari se necessario) e gli esempi (con Pluto.jl) di Applied Hierarchical Modeling in Ecology (https://github.com/mikemeredith/AHM_code; https://github.com/mikemeredith/AHMbook). Obiettivo: scrivere le funzioni in diversi modi per avvantaggiarsi delle funzionalità di julia nel ridurre allocazioni e produrre codice veloce 
 - studio Genie app - Genie framework (https://github.com/GenieFramework; https://genieframework.github.io/Genie.jl/dev/guides/Working_With_Genie_Apps.html). ! attenzione a gestire correttamente i comandi da REPL - script, senza fare autonomamente le cartelle in VS Code...
