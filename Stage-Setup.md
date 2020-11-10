@@ -1,12 +1,45 @@
 # Machine learning for satellite imagery, land cover and biodiversity spatio-temporal datasets
 
-2020-09-01
+2020-09-01, 2020-11-10
 
 Gianluca Salogni
 
 ## Roadmap
 
 from $ \emptyset $ to *progressive learning*...
+
+
+### III month - statistic tasks
+
+- II month unresolved tasks (pulire il codice, preparare il pacchetto HDFEos5.jl e copiarlo su repository github a sé stante - possibilità di caricamento tramite git-PKg) 
+- studio della statistica con julia [cartella dedicata] (https://statisticswithjulia.org/; https://github.com/h-Klok/StatsWithJuliaBook)
+- statistiche applicate: riprodurre in julia le funzioni (moduli vari se necessario) e gli esercizi (con Pluto.jl) di Applied Hierarchical Modeling in Ecology (https://github.com/mikemeredith/AHM_code; https://github.com/mikemeredith/AHMbook) 
+- studio Genie app - Genie framework (https://github.com/GenieFramework; https://genieframework.github.io/Genie.jl/dev/guides/Working_With_Genie_Apps.html). ! attenzione a gestire correttamente i comandi da REPL - script, senza fare autonomamente le cartelle in VS Code...
+- app Genie per Prisma, con funzionalità base di: autenticazione, file picker - saver, analisi statistica spettrogrammi, grafici, collegamento a dB locale sqlite e a dB spaziale postgres-postgis 13 (12?) [su quest'ultimo lavoriamo insieme] , grafi di dati [prendere spunto anche da Queryverse.jl, DataVoyager, Electron]  
+- grafo AST-CST del codice julia e analisi comparativa del pacchetto HDFEos5.jl 
+
+
+### II month [aggregated but explodable] tasks
+
+- First month unresolved tasks  
+- DataFrame.jl + julia academy DataFrame  
+- plots and graphs  
+- [? StatsKit.jl]  
+- Queryverse.jl + Electron  
+- matrices, tensors and graphs  
+- HDF5.jl  
+
+
+### First month [aggregated but explodable] tasks
+... *not by relevance-logical order*  
+
+- Setup a basic development environment (julia, python, R, VS Code, Docker) + minimal reproducible tutorial
+- First steps in julia through julia academy (https://juliaacademy.com/ : a. _introduction to julia_; b. _julia for data science_; **c.** **not this month** [questi sono costituiti da più lezioni segnalare regolarmente dove sei arrivato])
+- stage github repository + minimal reproducible tutorial
+- [? python, R, C-C++, java from julia]
+- tex-latex setup and reporting + minimal reproducible tutorial (https://github.com/sisl/tufte_algorithms_book)
+- Prisma satellite specs: ongoing study and information exchange
+
 
 **Metodo**
 
@@ -30,37 +63,6 @@ from $ \emptyset $ to *progressive learning*...
     
 
 3. confronto fra noi e soluzioni che proporremo
-
-
-### First month [aggregated but explodable] tasks
-... *not by relevance-logical order*  
-- Setup a basic development environment (julia, python, R, VS Code, Docker) + minimal reproducible tutorial
-
-- First steps in julia through julia academy (https://juliaacademy.com/ : a. _introduction to julia_; b. _julia for data science_; **c.** **not this month** [questi sono costituiti da più lezioni segnalare regolarmente dove sei arrivato])
-- stage github repository + minimal reproducible tutorial
-- [? python, R, C-C++, java from julia]
-- tex-latex setup and reporting + minimal reproducible tutorial (https://github.com/sisl/tufte_algorithms_book)
-- Prisma satellite specs: ongoing study and information exchange
-
-### II month [aggregated but explodable] tasks
-
-- First month unresolved tasks  
-- DataFrame.jl + julia academy DataFrame  
-- plots and graphs  
-- [? StatsKit.jl]  
-- Queryverse.jl + Electron  
-- matrices, tensors and graphs  
-- HDF5.jl  
-
-### III month - statistic tasks
-
-- II month unresolved tasks (pulire il codice, preparare il pacchetto HDFEos5.jl e copiarlo su repository github a sé stante - possibilità di caricamento tramite git-PKg) 
-- studio della statistica con julia [cartella dedicata] (https://statisticswithjulia.org/; https://github.com/h-Klok/StatsWithJuliaBook)
-- statistiche applicate: riprodurre in julia le funzioni (moduli vari se necessario) e gli esercizi (con Pluto.jl) di Applied Hierarchical Modeling in Ecology (https://github.com/mikemeredith/AHM_code; https://github.com/mikemeredith/AHMbook) 
-- studio Genie app - Genie framework (https://github.com/GenieFramework; https://genieframework.github.io/Genie.jl/dev/guides/Working_With_Genie_Apps.html). ! attenzione a gestire correttamente i comandi da REPL - script, senza fare autonomamente le cartelle in VS Code...
-- app Genie per Prisma, con funzionalità base di: autenticazione, file picker - saver, analisi statistica spettrogrammi, grafici, collegamento a dB locale sqlite e a dB spaziale postgres-postgis 13 (12?) [su quest'ultimo lavoriamo insieme] , grafi di dati [prendere spunto anche da Queryverse.jl, DataVoyager, Electron]  
-- grafo AST-CST del codice julia e analisi comparativa del pacchetto HDFEos5.jl 
-
  
 ### Some hints
 
