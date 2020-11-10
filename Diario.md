@@ -9,17 +9,17 @@ Compiti:
 6. vedi PearsonDistribution
 7. vedi GeneralizedLambdaDistribution
 
-Pausa pranzo:                                          
+Pausa pranzo: 14:00 - 14:30                                         
 
-Fine                                                                                             
+Fine 18:30                                                                                            
 Stato compiti:          
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 5. vedi SkewDist INIZIATO
-6. vedi PearsonDistribution
-7. vedi GeneralizedLambdaDistribution
+6. vedi PearsonDistribution FATTO
+7. vedi GeneralizedLambdaDistribution FATTO
 
 ---
 ### Giorno 09/11/2020
