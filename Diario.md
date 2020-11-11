@@ -18,8 +18,8 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 5. vedi SkewDist INIZIATO
-6. vedi QuadraticFormsMGHyp
-7. vedi ProjectManagement
+6. vedi QuadraticFormsMGHyp FATTO
+7. vedi ProjectManagement FATTO
 
 ---
 ### Giorno 10/11/2020
