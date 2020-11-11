@@ -6,8 +6,8 @@ Compiti:
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
 5. vedi SkewDist
-6. vedi GKDistribution
-7. vedi PowerLaws.jl
+6. vedi QuadraticFormsMGHyp
+7. vedi ProjectManagement
 
 Pausa pranzo:                                           
 
@@ -18,8 +18,8 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 5. vedi SkewDist INIZIATO
-6. vedi GKDistribution
-7. vedi PowerLaws.jl
+6. vedi QuadraticFormsMGHyp
+7. vedi ProjectManagement
 
 ---
 ### Giorno 10/11/2020
