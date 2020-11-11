@@ -1,3 +1,23 @@
+### Giorno 11/11/2020
+Inizio:  12:00                      
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+5. vedi come fare wrapper con Clang.jl
+5. vedi SkewDist
+
+Pausa pranzo:                                           
+
+Fine                                                                                              
+Stato compiti:          
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+5. vedi come fare wrapper con Clang.jl INIZIATO
+5. vedi SkewDist INIZIATO
+
+---
 ### Giorno 10/11/2020
 Inizio:  12:00                      
 Compiti:   
