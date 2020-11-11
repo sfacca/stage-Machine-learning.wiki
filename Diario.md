@@ -17,7 +17,7 @@ Stato compiti:
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
-5. vedi SkewDist INIZIATO
+5. vedi SkewDist FATTO
 6. vedi QuadraticFormsMGHyp FATTO
 7. vedi ProjectManagement FATTO
 
