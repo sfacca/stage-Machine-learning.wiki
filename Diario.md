@@ -9,17 +9,17 @@ Compiti:
 7. converti funzioni R primo capitolo AHM
 8. vedi Genie
 
-Pausa pranzo:                                            
+Pausa pranzo: 14:00 - 14:30                                            
 
-Fine                                                                                                
+Fine 18:30                                                                                                
 Stato compiti:          
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 6. vedi primo capitolo stats with julia FATTO
-7. converti funzioni R primo capitolo AHM
-8. vedi Genie
+7. converti funzioni R primo capitolo AHM INIZIATO
+8. vedi Genie FATTO
 
 ---
 ### Giorno 11/11/2020
