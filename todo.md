@@ -10,7 +10,7 @@
 8. vedi modo per definire in julia var env comuni a tutto il progetto per definire al volo eg cartella da dove caricare dati
 1. julia relfection introspection
 1. some clear interesting lessons starting from: https://www.youtube.com/watch?v=DGojI9xcCfg&list=PLP8iPy9hna6Q2Kr16aWPOKE0dz9OnsnIJ&index=2
-2. vedi pacchetti in https://discourse.julialang.org/t/random-variables-in-julia-working-list/48762 (fatto fine rmath incluso)
+2. vedi pacchetti in https://discourse.julialang.org/t/random-variables-in-julia-working-list/48762
 6. vedi  Genie app - Genie framework (https://github.com/GenieFramework; https://genieframework.github.io/Genie.jl/dev/guides/Working_With_Genie_Apps.html)
 7. fai app Genie per prisma con funzionalità base di: autenticazione, file browser - picker - saver, analisi statistica spettrogrammi, grafici, collegamento a dB locale sqlite e a dB spaziale postgres-postgis 13 (12?) [su quest'ultimo lavoriamo insieme] , grafi di dati [prendere spunto anche da Queryverse.jl, DataVoyager, Electron]
 
