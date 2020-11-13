@@ -6,6 +6,8 @@ Compiti:
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
 7. converti funzioni R primo capitolo AHM
+8. crea scheletro per webapp prisma
+7. vedi secondo capitolo stats with julia
 
 Pausa pranzo:                                              
 
@@ -16,6 +18,8 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R primo capitolo AHM INIZIATO
+8. crea scheletro per webapp prisma
+7. vedi secondo capitolo stats with julia
 
 ---
 ### Giorno 12/11/2020
