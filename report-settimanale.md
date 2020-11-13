@@ -1,3 +1,12 @@
+## Settimana n°10
+
+### Risultati:  
+ 1. aggiornato SkewDist
+ 2. visto framework Genie
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. userò fw Genie per creare webapp per lavorare sui file prisma(servizi verran aggiunti mano a mano)
+ 2. pacchetti visti di recente saran utili per convertire le funzioni statistiche dal pacchetto AHMbook
+---
 ## Settimana n°9
 
 ### Risultati:  
