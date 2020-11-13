@@ -9,17 +9,17 @@ Compiti:
 8. crea scheletro per webapp prisma
 7. vedi secondo capitolo stats with julia
 
-Pausa pranzo: 14:30 -                                              
+Pausa pranzo: 14:30 - 15:00                                                
 
-Fine                                                                                                  
+Fine 18:30                                                                                                 
 Stato compiti:          
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R primo capitolo AHM INIZIATO
-8. crea scheletro per webapp prisma
-7. vedi secondo capitolo stats with julia
+8. crea scheletro per webapp prisma FATTO
+7. vedi secondo capitolo stats with julia FATTO
 
 ---
 ### Giorno 12/11/2020
