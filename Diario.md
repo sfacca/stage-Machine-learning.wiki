@@ -9,7 +9,7 @@ Compiti:
 8. crea scheletro per webapp prisma
 7. vedi secondo capitolo stats with julia
 
-Pausa pranzo:                                              
+Pausa pranzo: 14:30 -                                              
 
 Fine                                                                                                  
 Stato compiti:          
