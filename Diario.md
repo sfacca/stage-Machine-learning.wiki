@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R primo capitolo AHM INIZIATO
 7. vedi terzo capitolo stats with julia
-8. 
+8. fai view band/stats
 
 ---
 ### Giorno 13/11/2020
