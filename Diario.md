@@ -11,7 +11,7 @@ Compiti:
 
 Pausa pranzo: 13:00 - 13:30                                                    
 
-Fine                                                                                                   
+Fine 17:00                                                                                                     
 Stato compiti:          
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R primo capitolo AHM INIZIATO
 7. vedi terzo capitolo stats with julia FATTO
-8. fai view band/stats
+8. fai view band/stats NON INIZIATO
 
 ---
 ### Giorno 13/11/2020
