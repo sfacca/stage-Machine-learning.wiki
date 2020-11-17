@@ -1,3 +1,27 @@
+### Giorno 17/11/2020
+Inizio:  12:00                      
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+5. vedi come fare wrapper con Clang.jl
+7. converti funzioni R primo capitolo AHM
+7. vedi quarto capitolo stats with julia 
+8. fai view band/stats
+
+Pausa pranzo:                                                      
+
+Fine 17:30                                                                                                         
+Stato compiti:          
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+5. vedi come fare wrapper con Clang.jl INIZIATO
+7. converti funzioni R primo capitolo AHM INIZIATO
+7. vedi quarto capitolo stats with julia  
+8. fai view band/stats INIZIATO
+
+---
 ### Giorno 16/11/2020
 Inizio:  12:00                      
 Compiti:   
