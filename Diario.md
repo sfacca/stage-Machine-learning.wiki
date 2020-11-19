@@ -9,7 +9,7 @@ Compiti:
 7. vedi sesto capitolo stats with julia 
 8. fai view band/stats
 
-Pausa pranzo:                                                        
+Pausa pranzo: 13:30 - 14:00                                                        
 
 Fine                                                                                                                 
 Stato compiti:          
