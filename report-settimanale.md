@@ -1,3 +1,11 @@
+## Settimana n°11
+
+### Risultati:  
+ 1. finito funzioni primo capitolo AHMBook
+ 2. visto primi capitoli di stats with julia
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. continuare studi su statistica con Julia
+---
 ## Settimana n°10
 
 ### Risultati:  
