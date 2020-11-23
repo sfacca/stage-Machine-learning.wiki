@@ -9,16 +9,16 @@ Compiti:
 7. vedi ottavo capitolo stats with julia 
 8. fai view band/stats
 
-Pausa pranzo:                                                          
+Pausa pranzo: 13:30 - 14:00                                                         
 
-Fine                                                                                                                     
+Fine 18:30                                                                                                                       
 Stato compiti:          
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
-7. converti funzioni R secondo capitolo AHM 
-7. vedi ottavo capitolo stats with julia 
+7. converti funzioni R secondo capitolo AHM INIZIATO
+7. vedi ottavo capitolo stats with julia INIZIATO
 8. fai view band/stats INIZIATO
 
 ---
