@@ -9,9 +9,9 @@ Compiti:
 7. vedi ottavo capitolo stats with julia 
 8. fai view band/stats
 
-Pausa pranzo:                                                         
+Pausa pranzo: 14:00 - 14:30                                                         
 
-Fine                                                                                                                         
+Fine 18:30                                                                                                                         
 Stato compiti:          
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
