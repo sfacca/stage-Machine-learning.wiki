@@ -1,3 +1,10 @@
+## Settimana n°12
+
+### Risultati:  
+ 1. finito di vedere il draft di statistics for julia
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. leggendo statistics for julia ho ripassato parecchi concetti di statistica utili
+---
 ## Settimana n°11
 
 ### Risultati:  
