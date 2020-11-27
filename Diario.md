@@ -18,7 +18,7 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
-7. vedi decimo capitolo stats with julia INIZIATO
+7. vedi decimo capitolo stats with julia FATTO
 8. fai view band/stats INIZIATO
 
 ---
