@@ -118,7 +118,7 @@ Stato compiti:
 8. fai view band/stats INIZIATO
 
 ---
-### Giorno 19/11/2020
+### Giorno 20/11/2020
 Inizio:  12:00                      
 Compiti:   
     
