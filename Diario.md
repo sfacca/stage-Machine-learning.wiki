@@ -9,10 +9,10 @@ Compiti:
 7. vedi appendice stats with julia
 8. fai view band/stats                                                           
 
-Pausa pranzo:                                                               
+Pausa pranzo: 13:30 - 14:00                                                              
 
-Fine                                                                                                                              
-Stato compiti:          
+Fine 18:30                                                                                                                                
+Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
