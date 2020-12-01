@@ -6,7 +6,7 @@ Compiti:
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
 7. converti funzioni R secondo capitolo AHM 
-7. vedi nono capitolo stats with julia 
+7. vedi appendice stats with julia
 8. fai view band/stats                                                           
 
 Pausa pranzo:                                                               
@@ -30,7 +30,7 @@ Compiti:
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
 7. converti funzioni R secondo capitolo AHM 
-7. vedi nono capitolo stats with julia 
+7. vedi appendice stats with julia 
 8. fai view band/stats                                                           
 
 Fine 18:30                                                                                                                            
