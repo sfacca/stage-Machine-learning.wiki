@@ -6,7 +6,8 @@ Compiti:
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
 7. converti funzioni R secondo capitolo AHM 
-8. fai view band/stats                                                           
+8. fai view band/stats  
+9. setup repo per pacchetto eos convert                                                            
 
 Pausa pranzo:                                                                
 
@@ -17,7 +18,8 @@ Stato compiti:
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
-8. fai view band/stats INIZIATO
+8. fai view band/stats INIZIATO  
+9. setup repo per pacchetto eos convert  
 
 ---
 ### Giorno 1/12/2020
