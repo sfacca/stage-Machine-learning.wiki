@@ -9,9 +9,9 @@ Compiti:
 8. fai view band/stats
 9. diminuisci allocazioni eos convert                                                            
 
-Pausa pranzo:                                                                 
+Pausa pranzo: 13:00 - 13:30                                                                 
 
-Fine                                                                                                                                    
+Fine  18:30                                                                                                                                    
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO  
-9. diminuisci allocazioni eos convert
+9. diminuisci allocazioni eos convert INIZIATO
 
 ---
 ### Giorno 2/12/2020
