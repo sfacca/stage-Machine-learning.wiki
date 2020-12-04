@@ -1,3 +1,11 @@
+
+## Settimana n°13
+
+### Risultati:  
+ 1. creato pacchetto prismaconvert
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. ottimizzare prismaconvert usando ciò che ho imparato da quando l'ho scritto
+---
 ## Settimana n°12
 
 ### Risultati:  
