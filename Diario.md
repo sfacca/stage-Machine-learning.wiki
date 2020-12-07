@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO  
-9. diminuisci allocazioni eos convert INIZIATO
+9. diminuisci allocazioni eos convert FATTO
 
 ---
 ### Giorno 4/12/2020
