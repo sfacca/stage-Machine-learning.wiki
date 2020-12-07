@@ -9,9 +9,9 @@ Compiti:
 8. fai view band/stats
 9. diminuisci allocazioni eos convert                                                            
 
-Pausa pranzo:                                                                    
+Pausa pranzo: 13:00 - 13:30                                                                    
 
-Fine                                                                                                                                           
+Fine 18:30                                                                                                                                           
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
