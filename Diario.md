@@ -6,7 +6,8 @@ Compiti:
 2. vedi GeometricFlux.jl
 5. vedi come fare wrapper con Clang.jl
 7. converti funzioni R secondo capitolo AHM 
-8. fai view band/stats                                                       
+8. fai view band/stats 
+9. grafo AST-CST del codice julia                                                      
 
 Pausa pranzo:                                                                     
 
@@ -18,6 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO  
+99. grafo AST-CST del codice julia
 
 ---
 ### Giorno 7/12/2020
