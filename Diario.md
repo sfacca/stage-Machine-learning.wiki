@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO  
-99. grafo AST-CST del codice julia INIZIATO
+99. grafo AST-CST del codice julia FATTO
 
 ---
 ### Giorno 8/12/2020
