@@ -6,7 +6,7 @@ Gianluca Salogni
 
 ## Roadmap
 
-from \emptyset to *progressive learning*...
+from $\emptyset$ to *progressive learning*...
 
 ### IV month - production
 
