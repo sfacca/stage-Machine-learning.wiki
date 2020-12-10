@@ -1,6 +1,6 @@
 # Machine learning for satellite imagery, land cover and biodiversity spatio-temporal datasets
 
-2020-09-01, 2020-11-10
+2020-09-01, 2020-11-10, 2020-12-10
 
 Gianluca Salogni
 
