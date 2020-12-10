@@ -6,7 +6,14 @@ Gianluca Salogni
 
 ## Roadmap
 
-from $ \emptyset $ to *progressive learning*...
+from \emptyset to *progressive learning*...
+
+### IV month - production
+
+- III month unresolved tasks (x...) 
+- produzione 1 - continuare con il pacchetto PrismaConvert: 0) testing (vedi test di pacchetti standard - cerca di fare qualcosa di simile), a) aggiungere almeno due esempi con pluto in cartella separata (senza dati in origine); b) attribuire la licenza MIT (verifica la possibilità) e mettere il tuo nome e riferimento come sviluppatore principale nei vari file; c) aggiungere documentazione a tutti i file .jl (se vuoi ora in italiano - poi lo traduco o lo traduciamo insieme); d) verificare le linee guida julia per la pubblicazione: https://github.com/JuliaRegistries/Registrator.jl, https://juliaregistries.github.io/Registrator.jl/stable/webui/#Usage-(For-Package-Maintainers)-1 [https://invenia.github.io/PkgTemplates.jl/stable/user/] (ma per ora non chiediamo registrazione)
+- produzione 2 - analisi codice: fare modulo di analisi codice-pacchetto-"programma" con funzionalita AST-CST (da collegare logicamente), dipendenze, variabili, type stability, allocazioni, ecc. (vedi anche: MethodAnalysis.jl, https://github.com/timholy/FlameGraphs.jl, https://discourse.julialang.org/t/disabling-allocations/51028) per salvare il tutto in un grafo, un dict, named tuples, dataframe..., o quanto ti sembra meglio (da spiegarmi)
+- produzione 3 - firme spettrali: analisi e riconoscimento firme spettrali "pure" su pixel basandosi su banca dati .txt (suggerimenti, vedere anche le firme identificabili negli intervalli-sottoinsiemi dello spettro intero: intervalli modulabili sia sulla funzione interpolabile dai valori delle bande per pixel, sia sulla sua derivata)
 
 
 ### III month - statistic tasks
