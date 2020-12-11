@@ -1,4 +1,11 @@
+## Settimana n°14
 
+### Risultati:  
+ 1. diminuito allocazioni maketif a 1/10 circa
+ 2. iniziato a provare visualizzazioni bande
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. finire di fare i primi plot su bande (il problema è che le bande sono "storte" e bisogna raddrizzarle togliendo le parti non utili)
+---
 ## Settimana n°13
 
 ### Risultati:  
