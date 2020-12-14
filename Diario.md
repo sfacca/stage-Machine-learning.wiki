@@ -9,7 +9,7 @@ Compiti:
 8. fai view band/stats
 9. prime analisi grafiche bande                                              
 
-Pausa pranzo:                                                                  
+Pausa pranzo: 12:30 - 13:00                                                                 
 
 Fine                                                                                                                                            
 Stato compiti:            
