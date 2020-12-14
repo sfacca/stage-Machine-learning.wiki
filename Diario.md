@@ -11,7 +11,7 @@ Compiti:
 
 Pausa pranzo: 12:30 - 13:00                                                                 
 
-Fine                                                                                                                                            
+Fine 17:30                                                                                                                                              
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
