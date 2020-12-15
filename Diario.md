@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO  
-9. prime analisi grafiche bande INIZIATO
+9. prime analisi grafiche bande FATTO
 
 ---
 ### Giorno 14/12/2020
