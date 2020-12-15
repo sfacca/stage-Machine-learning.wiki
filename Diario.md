@@ -1,3 +1,27 @@
+### Giorno 15/12/2020
+Inizio:  12:00                      
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+5. vedi come fare wrapper con Clang.jl
+7. converti funzioni R secondo capitolo AHM 
+8. fai view band/stats
+9. prime analisi grafiche bande                                              
+
+Pausa pranzo:                                                                   
+
+Fine                                                                                                                                              
+Stato compiti:            
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+5. vedi come fare wrapper con Clang.jl INIZIATO
+7. converti funzioni R secondo capitolo AHM INIZIATO
+8. fai view band/stats INIZIATO  
+9. prime analisi grafiche bande INIZIATO
+
+---
 ### Giorno 14/12/2020
 Inizio:  12:00                      
 Compiti:   
