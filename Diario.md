@@ -9,9 +9,9 @@ Compiti:
 8. fai view band/stats
 9. fai pagine landing(signup, login) e 2 vuote linkate con genie/stipple                                            
 
-Pausa pranzo:                                                                   
+Pausa pranzo: 14:00 - 14:30                                                                   
 
-Fine                                                                                                                                                 
+Fine 18:30                                                                                                                                                  
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO  
-9. fai pagine landing(signup, login) e 2 vuote linkate con genie/stipple  
+9. fai pagine landing(signup, login) e 2 vuote linkate con genie/stipple  INIZIATO
 
 ---
 ### Giorno 15/12/2020
