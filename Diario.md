@@ -9,9 +9,9 @@ Compiti:
 8. fai view band/stats
 9. fai pagine landing(signup, login) e 2 vuote linkate con genie/stipple                                            
 
-Pausa pranzo:                                                                   
+Pausa pranzo:  14:00 - 14:30                                                                 
 
-Fine                                                                                                                                      
+Fine 18:30                                                                                                                                      
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
