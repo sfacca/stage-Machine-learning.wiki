@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO  
-9. fai pagine landing(signup, login) e 2 vuote linkate con genie/stipple  INIZIATO
+9. fai pagine landing(signup, login) e 2 vuote linkate con genie/stipple FATTO
 
 ---
 ### Giorno 18/12/2020
