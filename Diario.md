@@ -9,9 +9,9 @@ Compiti:
 8. fai view band/stats   
 7. converti funzioni R terzo capitolo AHM                                       
 
-Pausa pranzo:                                                                    
+Pausa pranzo: 14:30 - 15:00                                                                   
 
-Fine                                                                                                                                             
+Fine  18:30                                                                                                                                           
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
@@ -19,7 +19,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 7. converti funzioni R secondo capitolo AHM INIZIATO
 8. fai view band/stats INIZIATO 
-7. converti funzioni R terzo capitolo AHM 
+7. converti funzioni R terzo capitolo AHM NON INIZIATO
 
 
 ---
