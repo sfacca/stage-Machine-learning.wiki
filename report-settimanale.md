@@ -1,3 +1,9 @@
+## Settimana n°15
+
+### Risultati:  
+ 1. fatto prime pagine genie
+ 2. fatto documentazione prime funzioni
+---
 ## Settimana n°14
 
 ### Risultati:  
