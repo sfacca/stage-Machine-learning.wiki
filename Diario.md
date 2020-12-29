@@ -9,15 +9,15 @@ Compiti:
 8. fai view band/stats   
 7. converti funzioni R terzo capitolo AHM                                       
 
-Pausa pranzo:                                                                    
+Pausa pranzo: 14:00 - 14:30                                                                   
 
-Fine                                                                                                                                               
+Fine  18:30                                                                                                                                               
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
-7. converti funzioni R secondo capitolo AHM INIZIATO
+7. converti funzioni R secondo capitolo AHM FATTO
 8. fai view band/stats INIZIATO 
 7. converti funzioni R terzo capitolo AHM NON INIZIATO
 
