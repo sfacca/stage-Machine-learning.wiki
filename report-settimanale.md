@@ -1,3 +1,8 @@
+## Settimana n°16
+
+### Risultati:  
+ 1. finito secondo capitolo AHMbook
+---
 ## Settimana n°15
 
 ### Risultati:  
