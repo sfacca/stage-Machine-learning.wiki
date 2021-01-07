@@ -10,17 +10,17 @@ Compiti:
 8. vedi AlgebricJulia / Catlab
                                     
 
-Pausa pranzo:       
+Pausa pranzo: 14:30 - 15:00      
 
-Fine                                                                                                                                                          
+Fine 18:00                                                                                                                                                         
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
 5. vedi come fare wrapper con Clang.jl INIZIATO
 8. fai view band/stats INIZIATO 
-7. converti funzioni R quinto capitolo AHM NON INIZIATO  
-8. vedi AlgebricJulia / Catlab
+7. converti funzioni R quinto capitolo AHM INIZIATO  
+8. vedi AlgebricJulia / Catlab INIZIATO  
 
 
 
