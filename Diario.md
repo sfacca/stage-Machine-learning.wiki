@@ -7,7 +7,7 @@ Compiti:
 5. vedi come fare wrapper con Clang.jl
 8. fai view band/stats   
 7. converti funzioni R quinto capitolo AHM  
-8. vedi AlgebricJulia 
+8. vedi AlgebricJulia / Catlab
                                     
 
 Pausa pranzo:       
@@ -20,7 +20,7 @@ Stato compiti:
 5. vedi come fare wrapper con Clang.jl INIZIATO
 8. fai view band/stats INIZIATO 
 7. converti funzioni R quinto capitolo AHM NON INIZIATO  
-8. vedi AlgebricJulia
+8. vedi AlgebricJulia / Catlab
 
 
 
