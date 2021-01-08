@@ -10,9 +10,9 @@ Compiti:
 8. vedi AlgebricJulia / Catlab
                                     
 
-Pausa pranzo:       
+Pausa pranzo: 13:30 - 14:00      
 
-Fine                                                                                                                                                           
+Fine  18:00                                                                                                                                                          
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
