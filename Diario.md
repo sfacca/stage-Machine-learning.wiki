@@ -1,3 +1,29 @@
+### Giorno 11/01/2021
+Inizio:  12:00                       
+Compiti:   
+    
+1. vedere binary builder.jl per usare C compilato da julia
+2. vedi GeometricFlux.jl
+5. vedi come fare wrapper con Clang.jl
+8. fai view band/stats   
+7. converti funzioni R quinto capitolo AHM  
+8. vedi AlgebricJulia / Catlab
+                                    
+
+Pausa pranzo:        
+
+Fine                                                                                                                                                             
+Stato compiti:            
+
+1. vedere binary builder.jl per usare C compilato da julia INIZIATO
+4. vedi GeometricFlux.jl INIZIATO
+5. vedi come fare wrapper con Clang.jl INIZIATO
+8. fai view band/stats INIZIATO 
+7. converti funzioni R quinto capitolo AHM INIZIATO  
+8. vedi AlgebricJulia / Catlab INIZIATO  
+
+---
+
 ### Giorno 7/01/2021
 Inizio:  12:00                       
 Compiti:   
