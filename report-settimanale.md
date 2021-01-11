@@ -1,3 +1,11 @@
+## Settimana n°17
+
+### Risultati:  
+ 1.  continuato AHM book
+ 2. ripassato teoria algebrica
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. creare algoritmo che prenda codice e lo trasformi in struttura algebrica con catlab
+---
 ## Settimana n°16
 
 ### Risultati:  
