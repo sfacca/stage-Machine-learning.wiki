@@ -10,7 +10,7 @@ Compiti:
 8. vedi AlgebricJulia / Catlab
                                   
 
-Fine                                                                                                                                                               
+Fine 19:30                                                                                                                                                              
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
