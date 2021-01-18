@@ -1,3 +1,10 @@
+## Settimana n°18
+
+### Risultati:  
+ 1.  continuato studio Catlab
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. fare algoritmo che crei wired diagram da codice parsato
+---
 ## Settimana n°17
 
 ### Risultati:  
