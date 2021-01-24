@@ -1,3 +1,11 @@
+## Settimana n°19
+
+### Risultati:  
+ 1.  continuato studio Catlab
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. fare algoritmo che prenda informazioni da codice parsato nella struttura definita
+ 2. il 4/2 ho l'ultimo esame
+---
 ## Settimana n°18
 
 ### Risultati:  
