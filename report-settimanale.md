@@ -1,3 +1,12 @@
+## Settimana n°20
+
+### Risultati:  
+ 1.  continuato studio Catlab
+ 2. fatto script per convertire dati in CSet
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. ottimizzare e ampliare CSet
+ 2. il 4/2 ho l'ultimo esame
+---
 ## Settimana n°19
 
 ### Risultati:  
