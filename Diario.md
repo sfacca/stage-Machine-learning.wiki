@@ -360,7 +360,7 @@ Stato compiti:
 
 ---
 
-### Giorno 7/01/2021
+### Giorno 8/01/2021
 Inizio:  12:00                       
 Compiti:   
     
