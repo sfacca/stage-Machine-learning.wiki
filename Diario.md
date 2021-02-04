@@ -9,8 +9,9 @@ Compiti:
 7. converti funzioni R quinto capitolo AHM  
 8. vedi AlgebricJulia / Catlab
 
-Fine 21:00    
-Pausa Pranzo 19:00 - 20:00                                                                                                                                                                          
+Pausa Pranzo 19:00 - 20:00  
+
+Fine 21:00       
 Stato compiti:            
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
