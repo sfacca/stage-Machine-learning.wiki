@@ -1,3 +1,11 @@
+## Settimana n°21
+
+### Risultati:  
+ 1.  continuato studio Catlab
+ 2. parsato alcuni pacchetti
+### Necessità e (quello che intendi fare con quello che hai già scoperto come fare)  
+ 1. ottimizzare e ampliare CSet
+---
 ## Settimana n°20
 
 ### Risultati:  
