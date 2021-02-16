@@ -11,8 +11,8 @@ Compiti:
 
 Pausa Pranzo         
 
-Fine                
-Stato compiti:            
+Fine 14:00 - 14:30                
+Stato compiti:    18:00        
 
 1. vedere binary builder.jl per usare C compilato da julia INIZIATO
 4. vedi GeometricFlux.jl INIZIATO
