@@ -1,5 +1,5 @@
 ### Giorno 17/2/2021
-Inizio:                            
+Inizio: 12:00                           
 Compiti:   
     
 1. vedere binary builder.jl per usare C compilato da julia
