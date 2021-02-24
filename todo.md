@@ -51,7 +51,7 @@
 * statistiche di base
 * TODO:
   * clustering, PCA, ecc.
-  * bayesian workflow
+  * [bayesian workflow](https://arxiv.org/pdf/2011.01808.pdf)
 
 3. information extraction
 * parsing (WIP)
