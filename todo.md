@@ -41,6 +41,27 @@
 5. vedi JLD2 in rapporto a HDF5 https://github.com/JuliaIO/JLD2.jl
 7. vedi https://github.com/appelmar/gdalcubes_R come esempio di rappresentazione dati (in R)
 
+### fine
+
+1. dati prisma:
+* lettura - scrittura
+* TODO: error handling
+
+2. statistica:
+* statistiche di base
+* TODO:
+  * clustering, PCA, ecc.
+  * bayesian workflow
+
+3. information extraction
+* parsing (WIP)
+* C-Sets (WIP)
+* genie-stipple webapp  (WIP) 
+* TODO
+  * NLP
+  * geographical data merging
+  * NN pipeline example
+
 
 
 
