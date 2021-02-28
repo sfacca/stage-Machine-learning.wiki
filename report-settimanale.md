@@ -1,3 +1,9 @@
+## Settimana n°22
+
+### Risultati:  
+ 1.  codice per generarre corpus
+ 2.  corpus
+---
 ## Settimana n°21
 
 ### Risultati:  
